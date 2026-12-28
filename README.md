@@ -117,7 +117,9 @@ ollama pull qwen2.5:3b && ollama pull llama3.2:3b
 
 ## License
 
-MIT; see [LICENSE](LICENSE).
+Non-commercial use only. The code and results are available under the
+[PolyForm Noncommercial License 1.0.0](LICENSE), which permits research, teaching and
+personal use. For commercial use, please contact the authors.
 
 ## Citation
 
