@@ -1,0 +1,14 @@
+{
+ "rescue-W100/gosc_w0.03/3e-05": "eta3e-05",
+ "rescue-W100/gosc_w0.03/0.0001": "eta0.0001",
+ "rescue-W100/gosc_w0.03/0.0003": "eta0.001",
+ "rescue-W100/gosc_w0.03/0.001": "eta0.007692",
+ "rescue-W50/gosc_w0.03/3e-05": "eta3e-05",
+ "rescue-W50/gosc_w0.03/0.0001": "eta3e-05",
+ "rescue-W50/gosc_w0.03/0.0003": "eta0.001",
+ "rescue-W50/gosc_w0.03/0.001": "eta0.007692",
+ "rescue-snr-5/gosc_w0.03/3e-05": "eta0.001",
+ "rescue-snr-5/gosc_w0.03/0.0001": "eta0.001",
+ "rescue-snr-5/gosc_w0.03/0.0003": "eta0.001",
+ "rescue-snr-5/gosc_w0.03/0.001": "eta0.0035"
+}

@@ -1,0 +1,267 @@
+{
+ "search-W100/gosc_v": [
+  "gosc",
+  "eta1e-05",
+  12063.24
+ ],
+ "search-W100/gosc_goodrate_v": [
+  "gosc_goodrate",
+  "eta3e-06",
+  8738.29
+ ],
+ "search-W100/periodic_uep_v": [
+  "periodic_uep",
+  "k8/eta0.001",
+  16300.42
+ ],
+ "search-W100/aoi_uep_v": [
+  "aoi_uep",
+  "k4/eta0.0001",
+  16207.67
+ ],
+ "search-W100/whittle": [
+  "whittle",
+  "eta0.03",
+  11264.98
+ ],
+ "search-W100/aoii": [
+  "aoii",
+  "eta0.001",
+  14754.24
+ ],
+ "search-W100/periodic": [
+  "sem_raf",
+  "k4",
+  14084.92
+ ],
+ "search-W100/learned": [
+  "learned_s2",
+  "eta0.0001",
+  16413.05
+ ],
+ "search-K10/gosc_v": [
+  "gosc",
+  "eta0.0003",
+  2416.89
+ ],
+ "search-K10/gosc_convrate_v": [
+  "gosc_convrate",
+  "eta3e-05",
+  7685.1
+ ],
+ "search-K10/gosc_goodrate_v": [
+  "gosc_goodrate",
+  "eta3e-05",
+  6973.23
+ ],
+ "search-K10/periodic_uep_v": [
+  "periodic_uep",
+  "k4/eta0.001",
+  17866.14
+ ],
+ "search-K10/aoi_uep_v": [
+  "aoi_uep",
+  "k4/eta0.001",
+  16911.16
+ ],
+ "search-K10/whittle": [
+  "whittle",
+  "eta0.01",
+  17214.69
+ ],
+ "search-K10/aoii": [
+  "aoii",
+  "eta0.003",
+  13850.54
+ ],
+ "search-K10/periodic": [
+  "sem_ras",
+  "k4/th0.05",
+  14209.41
+ ],
+ "search-K10/learned": [
+  "learned_s2",
+  "eta0.000373",
+  10342.3
+ ],
+ "search-clustered/gosc_v": [
+  "gosc",
+  "eta3e-05",
+  6046.41
+ ],
+ "search-clustered/gosc_convrate_v": [
+  "gosc_convrate",
+  "eta0.0",
+  10042.41
+ ],
+ "search-clustered/gosc_goodrate_v": [
+  "gosc_goodrate",
+  "eta1e-05",
+  5648.38
+ ],
+ "search-clustered/periodic_uep_v": [
+  "periodic_uep",
+  "k8/eta0.001",
+  11130.4
+ ],
+ "search-clustered/aoi_uep_v": [
+  "aoi_uep",
+  "k8/eta0.001",
+  11850.77
+ ],
+ "search-clustered/whittle": [
+  "whittle",
+  "eta0.03",
+  7508.99
+ ],
+ "search-clustered/aoii": [
+  "aoii",
+  "eta0.01",
+  6228.57
+ ],
+ "search-clustered/periodic": [
+  "sem_ras",
+  "k4/th0.2",
+  7688.92
+ ],
+ "search-clustered/learned": [
+  "learned_s2",
+  "eta0.000373",
+  8044.48
+ ],
+ "rescue-W100/gosc_v": [
+  "gosc_v",
+  "eta0.003",
+  675.19
+ ],
+ "rescue-W100/gosc_convrate_v": [
+  "gosc_convrate_v",
+  "eta0.001",
+  732.11
+ ],
+ "rescue-W100/gosc_goodrate_v": [
+  "gosc_goodrate_v",
+  "eta0.001",
+  502.5
+ ],
+ "rescue-W100/periodic_uep_v": [
+  "periodic_uep_v",
+  "k4/eta0.001",
+  18411.76
+ ],
+ "rescue-W100/aoi_uep_v": [
+  "aoi_uep_v",
+  "k4/eta0.001",
+  18070.69
+ ],
+ "rescue-W100/whittle": [
+  "whittle",
+  "eta0.3",
+  3876.1
+ ],
+ "rescue-W100/aoii": [
+  "aoii",
+  "eta0.1",
+  3561.49
+ ],
+ "rescue-W100/periodic": [
+  "sem_ras",
+  "k2/th1.0",
+  7328.04
+ ],
+ "rescue-W100/learned": [
+  "learned_s4",
+  "eta0.000518",
+  419.41
+ ],
+ "rescue-W50/gosc_v": [
+  "gosc_v",
+  "eta0.003",
+  461.43
+ ],
+ "rescue-W50/gosc_convrate_v": [
+  "gosc_convrate_v",
+  "eta0.001",
+  539.91
+ ],
+ "rescue-W50/gosc_goodrate_v": [
+  "gosc_goodrate_v",
+  "eta0.001",
+  481.59
+ ],
+ "rescue-W50/periodic_uep_v": [
+  "periodic_uep_v",
+  "k4/eta0.001",
+  15949.74
+ ],
+ "rescue-W50/aoi_uep_v": [
+  "aoi_uep_v",
+  "k4/eta0.0001",
+  15831.62
+ ],
+ "rescue-W50/whittle": [
+  "whittle",
+  "eta0.3",
+  3885.61
+ ],
+ "rescue-W50/aoii": [
+  "aoii",
+  "eta0.1",
+  3897.63
+ ],
+ "rescue-W50/periodic": [
+  "sem_ras",
+  "k2/th1.0",
+  7915.65
+ ],
+ "rescue-W50/learned": [
+  "learned_s4",
+  "eta0.000518",
+  419.59
+ ],
+ "rescue-snr-5/gosc_v": [
+  "gosc_v",
+  "eta0.003",
+  1843.3
+ ],
+ "rescue-snr-5/gosc_convrate_v": [
+  "gosc_convrate_v",
+  "eta0.001",
+  2248.47
+ ],
+ "rescue-snr-5/gosc_goodrate_v": [
+  "gosc_goodrate_v",
+  "eta0.001",
+  2300.74
+ ],
+ "rescue-snr-5/periodic_uep_v": [
+  "periodic_uep_v",
+  "k2/eta0.001",
+  40737.04
+ ],
+ "rescue-snr-5/aoi_uep_v": [
+  "aoi_uep_v",
+  "k2/eta0.001",
+  41459.62
+ ],
+ "rescue-snr-5/whittle": [
+  "whittle",
+  "eta0.1",
+  16923.08
+ ],
+ "rescue-snr-5/aoii": [
+  "aoii_nc",
+  "eta0.03",
+  12260.8
+ ],
+ "rescue-snr-5/periodic": [
+  "sem_ras_nc",
+  "k2/th0.4",
+  43280.07
+ ],
+ "rescue-snr-5/learned": [
+  "learned_s4",
+  "eta0.000268",
+  2453.96
+ ]
+}

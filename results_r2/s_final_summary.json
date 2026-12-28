@@ -1,0 +1,1190 @@
+{
+ "search-W100/periodic_good_v": {
+  "point": "k8",
+  "uses": 13734.1275,
+  "outcome": 74.05,
+  "target": 76.1875,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.6579806781976179,
+  "ratio_ci": [
+   1.5936542981917323,
+   1.7243409535739822
+  ],
+  "diff": -1.425,
+  "diff_ci": [
+   -5.590125,
+   2.7600624999999988
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-W100/aoi_good_v": {
+  "point": "k2",
+  "uses": 14834.7975,
+  "outcome": 71.3575,
+  "target": 76.1875,
+  "meets": true,
+  "sure": true,
+  "ratio": 1.7908533046583648,
+  "ratio_ci": [
+   1.7257151511536166,
+   1.8593899072591995
+  ],
+  "diff": -4.1175,
+  "diff_ci": [
+   -8.455125,
+   0.29756249999999906
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-W100/learned": {
+  "point": "eta0.000193",
+  "uses": 15412.41,
+  "outcome": 73.4975,
+  "target": 76.1875,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.8605825513458898,
+  "ratio_ci": [
+   1.7936724179575778,
+   1.9298454264683853
+  ],
+  "diff": -1.9775,
+  "diff_ci": [
+   -6.07,
+   2.1501249999999983
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-W100/tom2c": {
+  "point": "eta0.1",
+  "uses": 10899.9625,
+  "outcome": 79.065,
+  "target": 76.1875,
+  "meets": false,
+  "sure": false,
+  "ratio": 1.3158409384271845,
+  "ratio_ci": [
+   1.261589972880788,
+   1.3713334478901362
+  ],
+  "diff": 3.59,
+  "diff_ci": [
+   -0.8025625,
+   8.027687499999997
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-W100/gosc_goodrate_v": {
+  "point": "eta5.5e-06",
+  "uses": 8283.6475,
+  "outcome": 75.475,
+  "target": 76.1875,
+  "meets": true,
+  "sure": false
+ },
+ "search-W100/periodic": {
+  "point": "k4",
+  "uses": 13936.89,
+  "outcome": 74.0025,
+  "target": 76.1875,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.6824581200491693,
+  "ratio_ci": [
+   1.6239307541885233,
+   1.7442521752141404
+  ],
+  "diff": -1.4725,
+  "diff_ci": [
+   -5.77,
+   2.862562499999999
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-W100/whittle": {
+  "point": "eta0.03",
+  "uses": 11795.8,
+  "outcome": 80.415,
+  "target": 76.1875,
+  "meets": false,
+  "sure": false,
+  "ratio": 1.4239862331177178,
+  "ratio_ci": [
+   1.3675475715671837,
+   1.4825359289563944
+  ],
+  "diff": 4.94,
+  "diff_ci": [
+   0.7924375,
+   9.097562499999999
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-W100/aoii": {
+  "point": "eta0.0055",
+  "uses": 11411.1275,
+  "outcome": 80.0825,
+  "target": 76.1875,
+  "meets": false,
+  "sure": false,
+  "ratio": 1.3775486583657746,
+  "ratio_ci": [
+   1.3292162189456729,
+   1.4272108080652726
+  ],
+  "diff": 4.6075,
+  "diff_ci": [
+   0.5225,
+   8.685062499999999
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-W100/gosc_v": {
+  "point": "eta1.7e-05",
+  "uses": 9935.08,
+  "outcome": 75.6475,
+  "target": 76.1875,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.1993605473917137,
+  "ratio_ci": [
+   1.1563320975427838,
+   1.2455803215639767
+  ],
+  "diff": 0.1725,
+  "diff_ci": [
+   -4.0800625,
+   4.4500625
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-K10/periodic": {
+  "point": "k4/th0.02",
+  "uses": 15780.51,
+  "outcome": 58.0975,
+  "target": 57.775,
+  "meets": false,
+  "sure": false,
+  "ratio": 2.8928391712228634,
+  "ratio_ci": [
+   2.792590868734156,
+   2.9971483898368105
+  ],
+  "diff": 2.755,
+  "diff_ci": [
+   -0.3325,
+   5.835
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-K10/whittle": {
+  "point": "eta0.055",
+  "uses": 9736.3675,
+  "outcome": 58.335,
+  "target": 57.775,
+  "meets": false,
+  "sure": false,
+  "ratio": 1.7848437908167243,
+  "ratio_ci": [
+   1.7003544536351805,
+   1.875513960015413
+  ],
+  "diff": 2.9925,
+  "diff_ci": [
+   -0.24,
+   6.3875625
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-K10/aoii": {
+  "point": "eta0.003",
+  "uses": 13557.9275,
+  "outcome": 54.9825,
+  "target": 57.775,
+  "meets": true,
+  "sure": true,
+  "ratio": 2.4854015334485178,
+  "ratio_ci": [
+   2.3930563948670773,
+   2.581015373066254
+  ],
+  "diff": -0.36,
+  "diff_ci": [
+   -3.2275625,
+   2.550062499999999
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-K10/learned": {
+  "point": "eta0.000518",
+  "uses": 5367.9475,
+  "outcome": 60.66,
+  "target": 57.775,
+  "meets": false,
+  "sure": false,
+  "ratio": 0.9840371950632675,
+  "ratio_ci": [
+   0.9522389008803699,
+   1.0172023459131483
+  ],
+  "diff": 5.3175,
+  "diff_ci": [
+   1.77,
+   9.0
+  ],
+  "p_holm": 0.33849999999999997,
+  "verdict": "tie"
+ },
+ "search-K10/gosc_goodrate_v": {
+  "point": "eta5.5e-05",
+  "uses": 5455.025,
+  "outcome": 55.3425,
+  "target": 57.775,
+  "meets": true,
+  "sure": true
+ },
+ "search-K10/aoi_good_v": {
+  "point": "k4",
+  "uses": 15824.7675,
+  "outcome": 59.0775,
+  "target": 57.775,
+  "meets": false,
+  "sure": false,
+  "ratio": 2.900952332940729,
+  "ratio_ci": [
+   2.790499642880533,
+   3.012626901574178
+  ],
+  "diff": 3.735,
+  "diff_ci": [
+   0.4298750000000001,
+   7.08
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-K10/gosc_convrate_v": {
+  "point": "eta3e-05",
+  "uses": 7655.1525,
+  "outcome": 54.0225,
+  "target": 57.775,
+  "meets": true,
+  "sure": true,
+  "ratio": 1.4033212496734664,
+  "ratio_ci": [
+   1.351510695495583,
+   1.457758097813257
+  ],
+  "diff": -1.32,
+  "diff_ci": [
+   -4.1800625,
+   1.6075
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-K10/tom2c": {
+  "point": "eta0.1",
+  "uses": 14131.9475,
+  "outcome": 56.6475,
+  "target": 57.775,
+  "meets": true,
+  "sure": false,
+  "ratio": 2.590629282175609,
+  "ratio_ci": [
+   2.492959118119184,
+   2.689531243312742
+  ],
+  "diff": 1.305,
+  "diff_ci": [
+   -1.5475625,
+   4.070124999999998
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-K10/periodic_good_v": {
+  "point": "k2",
+  "uses": 16257.44,
+  "outcome": 53.095,
+  "target": 57.775,
+  "meets": true,
+  "sure": true,
+  "ratio": 2.9802686513810666,
+  "ratio_ci": [
+   2.872497684659507,
+   3.0902855958543656
+  ],
+  "diff": -2.2475,
+  "diff_ci": [
+   -4.9275625000000005,
+   0.395
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "search-K10/gosc_v": {
+  "point": "eta0.0003",
+  "uses": 2514.04,
+  "outcome": 60.59,
+  "target": 57.775,
+  "meets": false,
+  "sure": false,
+  "ratio": 0.46086681545914093,
+  "ratio_ci": [
+   0.4452806190815918,
+   0.4770929749142675
+  ],
+  "diff": 5.2475,
+  "diff_ci": [
+   1.8249375,
+   8.6175
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "search-clustered/periodic": {
+  "point": "k4/th0.2",
+  "uses": 8348.6225,
+  "outcome": 60.905,
+  "target": 59.0,
+  "meets": false,
+  "sure": false,
+  "ratio": 2.118518974340756,
+  "ratio_ci": [
+   2.0089386681433257,
+   2.2367008189111943
+  ],
+  "diff": -2.485,
+  "diff_ci": [
+   -7.235062500000001,
+   2.2351249999999983
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "search-clustered/whittle": {
+  "point": "eta0.055",
+  "uses": 5968.6025,
+  "outcome": 54.3875,
+  "target": 59.0,
+  "meets": true,
+  "sure": true,
+  "ratio": 1.514572930629894,
+  "ratio_ci": [
+   1.4282388322171409,
+   1.6065696358464172
+  ],
+  "diff": -9.0025,
+  "diff_ci": [
+   -13.245,
+   -4.834687500000005
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "search-clustered/aoii": {
+  "point": "eta0.017",
+  "uses": 5236.4225,
+  "outcome": 56.06,
+  "target": 59.0,
+  "meets": true,
+  "sure": true,
+  "ratio": 1.3287773430784369,
+  "ratio_ci": [
+   1.2546602428698301,
+   1.4086627925294293
+  ],
+  "diff": -7.33,
+  "diff_ci": [
+   -11.42525,
+   -3.2199375000000012
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "search-clustered/learned": {
+  "point": "eta0.000518",
+  "uses": 5938.3775,
+  "outcome": 61.9075,
+  "target": 59.0,
+  "meets": false,
+  "sure": false,
+  "ratio": 1.5069031340856796,
+  "ratio_ci": [
+   1.4351573465542624,
+   1.5858261971971772
+  ],
+  "diff": -1.4825,
+  "diff_ci": [
+   -6.6425625,
+   3.712562499999999
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "search-clustered/periodic_good_v": {
+  "point": "k16",
+  "uses": 9747.925,
+  "outcome": 54.09,
+  "target": 59.0,
+  "meets": true,
+  "sure": true,
+  "ratio": 2.473601372316285,
+  "ratio_ci": [
+   2.3348115743698843,
+   2.6185272655110596
+  ],
+  "diff": -9.3,
+  "diff_ci": [
+   -13.5775625,
+   -5.175
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "search-clustered/aoi_good_v": {
+  "point": "k8",
+  "uses": 10112.215,
+  "outcome": 55.1575,
+  "target": 59.0,
+  "meets": true,
+  "sure": true,
+  "ratio": 2.5660424040149388,
+  "ratio_ci": [
+   2.4329995413803394,
+   2.704861004631267
+  ],
+  "diff": -8.2325,
+  "diff_ci": [
+   -12.5200625,
+   -4.042437500000001
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "search-clustered/tom2c": {
+  "point": "eta0.55",
+  "uses": 4838.1125,
+  "outcome": 58.145,
+  "target": 59.0,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.2277035081230696,
+  "ratio_ci": [
+   1.1527878090673493,
+   1.306966529025296
+  ],
+  "diff": -5.245,
+  "diff_ci": [
+   -9.4775625,
+   -1.0199375000000008
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "search-clustered/schednet": {
+  "point": "k102",
+  "uses": 6338.4675,
+  "outcome": 58.0025,
+  "target": 59.0,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.608428655983932,
+  "ratio_ci": [
+   1.5133358938285901,
+   1.709340430408217
+  ],
+  "diff": -5.3875,
+  "diff_ci": [
+   -9.647625000000001,
+   -1.287437500000001
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "search-clustered/gosc_convrate_v": {
+  "point": "eta0.0",
+  "uses": 10366.53,
+  "outcome": 59.32,
+  "target": 59.0,
+  "meets": false,
+  "sure": false,
+  "ratio": 2.63057654158787,
+  "ratio_ci": [
+   2.497245345728404,
+   2.7671562203605133
+  ],
+  "diff": -4.07,
+  "diff_ci": [
+   -8.700125,
+   0.47756249999999906
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "search-clustered/gosc_v": {
+  "point": "eta3e-05",
+  "uses": 6123.2375,
+  "outcome": 58.1275,
+  "target": 59.0,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.5538125994012613,
+  "ratio_ci": [
+   1.4828123107027662,
+   1.6303922679452862
+  ],
+  "diff": -5.2625,
+  "diff_ci": [
+   -9.4428125,
+   -1.0748750000000018
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "search-clustered/gosc_goodrate_v": {
+  "point": "eta3e-05",
+  "uses": 3940.7825,
+  "outcome": 63.39,
+  "target": 59.0,
+  "meets": false,
+  "sure": false
+ },
+ "rescue-W100/gosc_goodrate_v": {
+  "point": "eta0.0055",
+  "uses": 345.105,
+  "outcome": 0.865,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false
+ },
+ "rescue-W100/periodic": {
+  "point": "k2/th2.0",
+  "uses": 6130.68,
+  "outcome": 0.856875,
+  "target": 0.858375,
+  "meets": false,
+  "sure": false,
+  "ratio": 17.764680314686835,
+  "ratio_ci": [
+   16.892539955045788,
+   18.678032377905378
+  ],
+  "diff": 0.008125,
+  "diff_ci": [
+   -0.0065625,
+   0.0225
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W100/learned": {
+  "point": "eta0.00072",
+  "uses": 391.0225,
+  "outcome": 0.8646875,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.1330537082916792,
+  "ratio_ci": [
+   1.0939419919035716,
+   1.1733757041085502
+  ],
+  "diff": 0.0003125,
+  "diff_ci": [
+   -0.0134375,
+   0.01375
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W100/tom2c": {
+  "point": "eta1.3",
+  "uses": 3646.0725,
+  "outcome": 0.90625,
+  "target": 0.858375,
+  "meets": true,
+  "sure": true,
+  "ratio": 10.565110618507411,
+  "ratio_ci": [
+   10.037102046041074,
+   11.132325019771992
+  ],
+  "diff": -0.04125,
+  "diff_ci": [
+   -0.055625,
+   -0.0271875
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "rescue-W100/schednet": {
+  "point": "k803",
+  "uses": 1647.665,
+  "outcome": 0.8675,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 4.774387505252024,
+  "ratio_ci": [
+   4.599501565037597,
+   4.960610471758846
+  ],
+  "diff": -0.0025,
+  "diff_ci": [
+   -0.0175,
+   0.0128125
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W100/periodic_good_v": {
+  "point": "k8",
+  "uses": 16222.8175,
+  "outcome": 0.9475,
+  "target": 0.858375,
+  "meets": true,
+  "sure": true,
+  "ratio": 47.008352530389296,
+  "ratio_ci": [
+   45.35523025483474,
+   48.731944116501204
+  ],
+  "diff": -0.0825,
+  "diff_ci": [
+   -0.095625,
+   -0.0696875
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "rescue-W100/whittle": {
+  "point": "eta0.55",
+  "uses": 2772.75,
+  "outcome": 0.858125,
+  "target": 0.858375,
+  "meets": false,
+  "sure": false,
+  "ratio": 8.03451123571087,
+  "ratio_ci": [
+   7.7105524313550875,
+   8.371614957181043
+  ],
+  "diff": 0.006875,
+  "diff_ci": [
+   -0.0078125,
+   0.021875
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W100/aoii": {
+  "point": "eta0.17",
+  "uses": 2566.585,
+  "outcome": 0.8640625,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 7.437113342316106,
+  "ratio_ci": [
+   7.081924774122389,
+   7.8044972351254716
+  ],
+  "diff": 0.0009375,
+  "diff_ci": [
+   -0.0134375,
+   0.015007812499999886
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W100/aoi_good_v": {
+  "point": "k8",
+  "uses": 16174.52,
+  "outcome": 0.93875,
+  "target": 0.858375,
+  "meets": true,
+  "sure": true,
+  "ratio": 46.8684023702931,
+  "ratio_ci": [
+   45.2397707161401,
+   48.58998538682941
+  ],
+  "diff": -0.07375,
+  "diff_ci": [
+   -0.0878125,
+   -0.06
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "rescue-W100/gosc_convrate_v": {
+  "point": "eta0.003",
+  "uses": 631.04,
+  "outcome": 0.8671875,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.8285449355993102,
+  "ratio_ci": [
+   1.7711130438469713,
+   1.8880222757014549
+  ],
+  "diff": -0.0021875,
+  "diff_ci": [
+   -0.0140625,
+   0.01
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W100/gosc_v": {
+  "point": "eta0.0055",
+  "uses": 627.24,
+  "outcome": 0.8625,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.8175337940626766,
+  "ratio_ci": [
+   1.7652731119397231,
+   1.872293919337021
+  ],
+  "diff": 0.0025,
+  "diff_ci": [
+   -0.005,
+   0.0096875
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W50/periodic": {
+  "point": "k2/th1.0",
+  "uses": 6154.1325,
+  "outcome": 0.8534375,
+  "target": 0.858375,
+  "meets": false,
+  "sure": false,
+  "ratio": 17.802846542708988,
+  "ratio_ci": [
+   16.912564715350776,
+   18.731797310775093
+  ],
+  "diff": 0.0115625,
+  "diff_ci": [
+   -0.0025,
+   0.025625
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W50/whittle": {
+  "point": "eta0.55",
+  "uses": 2763.2325,
+  "outcome": 0.8515625,
+  "target": 0.858375,
+  "meets": false,
+  "sure": false,
+  "ratio": 7.993556225727366,
+  "ratio_ci": [
+   7.687949294561029,
+   8.322842069583535
+  ],
+  "diff": 0.0134375,
+  "diff_ci": [
+   -0.00125,
+   0.0284375
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W50/aoii": {
+  "point": "eta0.17",
+  "uses": 2992.0825,
+  "outcome": 0.863125,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 8.655579903524188,
+  "ratio_ci": [
+   8.225803865935553,
+   9.1257859890984
+  ],
+  "diff": 0.001875,
+  "diff_ci": [
+   -0.012195312499999993,
+   0.016875
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W50/learned": {
+  "point": "eta0.00072",
+  "uses": 391.8775,
+  "outcome": 0.8646875,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.1336341874407874,
+  "ratio_ci": [
+   1.094518265800076,
+   1.1734561240023547
+  ],
+  "diff": 0.0003125,
+  "diff_ci": [
+   -0.013125,
+   0.0140625
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W50/periodic_good_v": {
+  "point": "k4",
+  "uses": 15205.21,
+  "outcome": 0.9390625,
+  "target": 0.858375,
+  "meets": true,
+  "sure": true,
+  "ratio": 43.986056569250685,
+  "ratio_ci": [
+   42.29383579344251,
+   45.793843221229
+  ],
+  "diff": -0.0740625,
+  "diff_ci": [
+   -0.0875,
+   -0.0609375
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "rescue-W50/aoi_good_v": {
+  "point": "k4",
+  "uses": 15103.8075,
+  "outcome": 0.941875,
+  "target": 0.858375,
+  "meets": true,
+  "sure": true,
+  "ratio": 43.692716582413055,
+  "ratio_ci": [
+   42.106971282431246,
+   45.352541711409266
+  ],
+  "diff": -0.076875,
+  "diff_ci": [
+   -0.0903125,
+   -0.063125
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "rescue-W50/tom2c": {
+  "point": "eta1.3",
+  "uses": 1752.18,
+  "outcome": 0.8859375,
+  "target": 0.858375,
+  "meets": true,
+  "sure": true,
+  "ratio": 5.068755288451108,
+  "ratio_ci": [
+   4.853526468241659,
+   5.298865061295232
+  ],
+  "diff": -0.0209375,
+  "diff_ci": [
+   -0.0359375,
+   -0.00625
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "rescue-W50/schednet": {
+  "point": "k201",
+  "uses": 1416.26,
+  "outcome": 0.8590625,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 4.096996521374383,
+  "ratio_ci": [
+   3.939185640124061,
+   4.267654816697003
+  ],
+  "diff": 0.0059375,
+  "diff_ci": [
+   -0.0090625,
+   0.0209375
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W50/gosc_goodrate_v": {
+  "point": "eta0.0055",
+  "uses": 345.6825,
+  "outcome": 0.865,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false
+ },
+ "rescue-W50/gosc_convrate_v": {
+  "point": "eta0.0055",
+  "uses": 413.225,
+  "outcome": 0.86125,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.195388832237675,
+  "ratio_ci": [
+   1.160257563330055,
+   1.2318349306644967
+  ],
+  "diff": 0.00375,
+  "diff_ci": [
+   -0.00625,
+   0.01375
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-W50/gosc_v": {
+  "point": "eta0.0055",
+  "uses": 429.1725,
+  "outcome": 0.8646875,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 1.2415222060705995,
+  "ratio_ci": [
+   1.2134017383248494,
+   1.270836254783915
+  ],
+  "diff": 0.0003125,
+  "diff_ci": [
+   -0.0059375,
+   0.0065625
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-snr-5/gosc_goodrate_v": {
+  "point": "eta0.0017",
+  "uses": 1996.35,
+  "outcome": 0.8715625,
+  "target": 0.858375,
+  "meets": true,
+  "sure": true
+ },
+ "rescue-snr-5/periodic": {
+  "point": "k4/th1.0",
+  "uses": 30910.1,
+  "outcome": 0.8640625,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 15.483307035339495,
+  "ratio_ci": [
+   14.643633464583035,
+   16.36060842362521
+  ],
+  "diff": 0.0075,
+  "diff_ci": [
+   -0.006875,
+   0.021875
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-snr-5/schednet": {
+  "point": "k402",
+  "uses": 5941.7175,
+  "outcome": 0.858125,
+  "target": 0.858375,
+  "meets": false,
+  "sure": false,
+  "ratio": 2.9762904801262304,
+  "ratio_ci": [
+   2.8492596187730896,
+   3.1068564769584377
+  ],
+  "diff": 0.0134375,
+  "diff_ci": [
+   -0.0015625,
+   0.0284375
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-snr-5/periodic_good_v": {
+  "point": "k4",
+  "uses": 40767.71,
+  "outcome": 0.9203125,
+  "target": 0.858375,
+  "meets": true,
+  "sure": true,
+  "ratio": 20.421123550479624,
+  "ratio_ci": [
+   19.40009233443658,
+   21.50397504245498
+  ],
+  "diff": -0.04875,
+  "diff_ci": [
+   -0.061875,
+   -0.0353125
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "rescue-snr-5/learned": {
+  "point": "eta0.000373",
+  "uses": 2509.875,
+  "outcome": 0.8753125,
+  "target": 0.858375,
+  "meets": true,
+  "sure": true,
+  "ratio": 1.257231948305658,
+  "ratio_ci": [
+   1.2059421755890292,
+   1.3096276750877556
+  ],
+  "diff": -0.00375,
+  "diff_ci": [
+   -0.016875,
+   0.0096875
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-snr-5/tom2c": {
+  "point": "eta1.3",
+  "uses": 9673.15,
+  "outcome": 0.8884375,
+  "target": 0.858375,
+  "meets": true,
+  "sure": true,
+  "ratio": 4.8454178876449525,
+  "ratio_ci": [
+   4.596701839510167,
+   5.109108313315481
+  ],
+  "diff": -0.016875,
+  "diff_ci": [
+   -0.03063281249999999,
+   -0.0034375
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "rescue-snr-5/whittle": {
+  "point": "eta0.17",
+  "uses": 13030.4075,
+  "outcome": 0.8678125,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 6.527115736218599,
+  "ratio_ci": [
+   6.233077621857834,
+   6.832547205219244
+  ],
+  "diff": 0.00375,
+  "diff_ci": [
+   -0.010625,
+   0.0184375
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-snr-5/aoii": {
+  "point": "eta0.055",
+  "uses": 9746.78,
+  "outcome": 0.864375,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 4.882300197861097,
+  "ratio_ci": [
+   4.629959079973814,
+   5.149543625180534
+  ],
+  "diff": 0.0071875,
+  "diff_ci": [
+   -0.00625,
+   0.02125
+  ],
+  "p_holm": 0.0057,
+  "verdict": "win"
+ },
+ "rescue-snr-5/aoi_good_v": {
+  "point": "k2",
+  "uses": 40333.925,
+  "outcome": 0.9278125,
+  "target": 0.858375,
+  "meets": true,
+  "sure": true,
+  "ratio": 20.203834497958777,
+  "ratio_ci": [
+   19.16637219680414,
+   21.3123244558469
+  ],
+  "diff": -0.05625,
+  "diff_ci": [
+   -0.0696875,
+   -0.0428125
+  ],
+  "p_holm": 0.0057,
+  "verdict": "mixed"
+ },
+ "rescue-snr-5/gosc_convrate_v": {
+  "point": "eta0.003",
+  "uses": 1804.1475,
+  "outcome": 0.8621875,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 0.9037230445563154,
+  "ratio_ci": [
+   0.8636099082035684,
+   0.9440550098179358
+  ],
+  "diff": 0.009375,
+  "diff_ci": [
+   -0.003125,
+   0.0215625
+  ],
+  "p_holm": 0.0057,
+  "verdict": "loss"
+ },
+ "rescue-snr-5/gosc_v": {
+  "point": "eta0.003",
+  "uses": 1831.55,
+  "outcome": 0.861875,
+  "target": 0.858375,
+  "meets": true,
+  "sure": false,
+  "ratio": 0.9174493450547249,
+  "ratio_ci": [
+   0.8777659904906119,
+   0.9560066426156546
+  ],
+  "diff": 0.0096875,
+  "diff_ci": [
+   -0.0015625,
+   0.0209375
+  ],
+  "p_holm": 0.0057,
+  "verdict": "loss"
+ }
+}

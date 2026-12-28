@@ -1,0 +1,50 @@
+{
+  "search-W100/periodic/0.0003": [
+    "sem_ra",
+    "k2"
+  ],
+  "search-W100/periodic/0.001": [
+    "sem_ra",
+    "k4"
+  ],
+  "search-W100/periodic/0.003": [
+    "sem_raf",
+    "k4"
+  ],
+  "search-W100/periodic/0.01": [
+    "sem_ras",
+    "k8/th1.0"
+  ],
+  "search-K10/periodic/0.0003": [
+    "sem_ra",
+    "k2"
+  ],
+  "search-K10/periodic/0.001": [
+    "sem_ras",
+    "k4/th0.05"
+  ],
+  "search-K10/periodic/0.003": [
+    "sem_ras",
+    "k8/th1.0"
+  ],
+  "search-K10/periodic/0.01": [
+    "sem_ras",
+    "k8/th1.0"
+  ],
+  "search-clustered/periodic/0.0003": [
+    "sem_ras",
+    "k2/th0.02"
+  ],
+  "search-clustered/periodic/0.001": [
+    "sem_ras",
+    "k4/th0.1"
+  ],
+  "search-clustered/periodic/0.003": [
+    "sem_ras",
+    "k4/th0.1"
+  ],
+  "search-clustered/periodic/0.01": [
+    "sem_ras",
+    "k8/th1.0"
+  ]
+}

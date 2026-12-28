@@ -3,9 +3,41 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .DS_Store
-# decompressed copies of results/*.jsonl.gz
+# decompressed copies of the *.jsonl.gz files
 results/noise.jsonl
 results/overhead.jsonl
 results/shared.jsonl
+results_r2/noise.jsonl
+results_r2/overhead.jsonl
+results_r2/shared.jsonl
+results_r2/c_control.jsonl
+results_r2/c_final.jsonl
+results_r2/c_side_noise.jsonl
+results_r2/c_side_overhead.jsonl
+results_r2/c_transfer.jsonl
+results_r2/c_tune.jsonl
+results_r2/c_vfinal.jsonl
+results_r2/c_vtune.jsonl
+results_r2/decouple.jsonl
+results_r2/delay_calib.jsonl
+results_r2/delay_final.jsonl
+results_r2/delay_sweep.jsonl
+results_r2/main_noise.jsonl
+results_r2/main_overhead.jsonl
+results_r2/main_robust.jsonl
+results_r2/nr.jsonl
+results_r2/s_final.jsonl
+results_r2/s_objective.jsonl
+results_r2/s_refine.jsonl
+results_r2/s_runs.jsonl
+results_r2/s_runs_sweep.jsonl
+results_r2/s_sweep.jsonl
+results_r2/s_transfer.jsonl
+results_r2/side_v_noise.jsonl
+results_r2/side_v_overhead.jsonl
+results_r2/v_final.jsonl
+results_r2/v_learned_sweep.jsonl
+results_r2/v_runs.jsonl
+results_r2/v_sweep.jsonl
 # generated figures and tables
 figures/

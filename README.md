@@ -1,29 +1,38 @@
 # GOSC: Resource-Efficient Semantic Communication for Heterogeneous Agentic Teams
 
-Simulator, configurations, per-mission results and cached LLM responses for the paper
+Simulator, configurations, per-mission results, trained baseline policies and cached LLM
+responses for the paper
 
 > F. Rezazadeh, H. Chergui, L. Liu, and M. Debbah, "Resource-Efficient Semantic
 > Communication for Heterogeneous Agentic Teams," submitted for publication.
 
-Teams of autonomous agents, including large language model (LLM) agents, must
-coordinate over scarce and unreliable wireless links. **GOSC** (goal-oriented semantic
-communication) is a closed-loop co-design that jointly decides *what* each agent sends,
-*when* it sends it, and *how reliably* it is transmitted, based on each message's value to
-the team task; an edge broadcast of the team's common knowledge closes the loop. The use
+Teams of autonomous agents, including large language model (LLM) agents, must coordinate
+over scarce and unreliable wireless links. **GOSC** (goal-oriented semantic communication)
+is a training-free scheduler. It sends a message when the message's expected value to the
+team exceeds the price of the channel uses needed to deliver it, at the rate with the
+highest goodput. An edge broadcast of the team's shared knowledge closes the loop. The use
 case is multi-UAV search and rescue over a block-fading uplink.
 
-Every number, table and figure in the paper is generated from the per-mission results in
-this repository, and every mission can be re-simulated from its seed.
+This version replaces the earlier rule that chose messages and rates jointly. In our
+comparisons, adapting the rate to the message value brought no consistent gain; most
+savings came from deciding *what* to send and *when* by value. The earlier rule is kept as
+a baseline.
 
 ## Contents
 
 | Path | What it contains |
 |---|---|
-| `gosc/` | The simulator: world and sensing, beliefs, block-fading channel (outage and finite-blocklength models), message formats, planner and LLM agents, value functions, GOSC scheduler and all baselines; `gosc/realistic.py` adds imperfect values, per-packet overhead with uplink + downlink cost accounting, and a shared network-wide uplink |
-| `experiments/` | Campaigns, statistics, figures and tables of the main evaluation |
-| `tests/` | Unit and regression tests |
-| `results/` | Per-mission results of every experiment (large files gzip-compressed) and cached LLM responses (`results/llm_cache/`) |
-| `scripts/unpack_results.sh` | Decompresses `results/*.jsonl.gz` |
+| `gosc/` | Base simulator: world and sensing, beliefs, block-fading channel, message formats, planner and LLM agents, value functions, the earlier joint scheduler and the periodic baselines |
+| `gosc_ext/` | Current scheduler (`confirm.py`, scheme `gosc_w0.03`; goodput rule in `delay.py`), further baselines, experiments, statistics, tables and figures |
+| `experiments/` | Campaigns and plots of the first evaluation; some of its results serve as targets and tuning grids |
+| `tests/`, `tests_ext/` | Unit and regression tests |
+| `results/`, `results_r2/` | Per-mission results (large files gzip-compressed), trained policies (`results_r2/learned/`, `results_r2/dispatch/`) and cached LLM responses (`llm_cache/`) |
+| `scripts/unpack_results.sh` | Decompresses the result files |
+
+Baselines: tuned periodic semantic schedules, Whittle-index and age-of-incorrect-information
+triggers (`gosc_ext/delay.py`), rules adapted from ToM2C and SchedNet (`gosc_ext/sota.py`),
+five training runs of a MAPPO scheduler (`gosc_ext/learned.py`) and an end-to-end SchedNet on
+a separate one-slot task (`gosc_ext/dispatch_schednet.py`).
 
 ## Installation
 
@@ -32,83 +41,79 @@ Python 3.9 or later.
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-./scripts/unpack_results.sh                          # decompress the large result files
-.venv/bin/python -m pytest -q tests                   # 85 tests
+.venv/bin/pip install torch                           # only for training and tests_ext/test_sota.py
+./scripts/unpack_results.sh                           # decompress the large result files
+.venv/bin/python -m pytest -q tests tests_ext         # 200 tests
 ```
 
-Run one mission:
+Run one mission with the current scheduler or with the earlier joint rule:
 
 ```bash
+.venv/bin/python -c "from gosc_ext.run_c import ME; from gosc_ext.sim import run_ext; from gosc_ext.config import ExtConfig; print(run_ext(ExtConfig(), ME, 0))"
 .venv/bin/python -m gosc.simulator --scheme gosc --seed 0
 ```
 
 ## Reproducing the paper
 
-The analysis scripts read the stored results, so every table and figure can be rebuilt in
-seconds without re-simulating; they are written to `figures/`.
+The scripts below read the stored missions and write tables, numbers and figures to
+`figures/`. No mission is simulated again.
 
 ```bash
-.venv/bin/python -m experiments.plot                  # main evaluation
-.venv/bin/python -m experiments.plot_revision         # value functions, rescue task, validation
-.venv/bin/python -m experiments.plot_realistic        # Tables VII, IX-XII, Figures 3 and 5
+.venv/bin/python -m gosc_ext.report                   # numbers_r2
+.venv/bin/python -m gosc_ext.report_r3                # numbers_r3
+.venv/bin/python -m gosc_ext.report_c                 # main table, frontier figure, numbers_c
+.venv/bin/python -m gosc_ext.report_second_c          # overheads, value errors, LLM teams
+.venv/bin/python -m gosc_ext.report_objective_ranks   # mission objective
+.venv/bin/python -m gosc_ext.check_objective_split    # mission objective by task
 ```
 
-To re-simulate from scratch (times on an 8-core Apple M1):
-
-```bash
-# main evaluation
-.venv/bin/python -m experiments.run_all --seeds 100                 # ~30 min
-.venv/bin/python -m experiments.run_revision --seeds 100            # ~90 min
-.venv/bin/python -m experiments.validate_headline                   # fresh seeds 3000-3099
-.venv/bin/python -m experiments.analyze_scheduler --seeds 30
-.venv/bin/python -m experiments.run_joint --seeds 100
-.venv/bin/python -m experiments.diagnose_value && .venv/bin/python -m experiments.analyze_fidelity
-
-# imperfect values, packet overhead, shared uplink, scheduler structure
-.venv/bin/python -m experiments.analyze_theory --seeds 30                    # Theorems 1-2, Proposition 2
-.venv/bin/python -m experiments.run_realistic --only noise shared overhead     # ~6.5 h on 7 workers
-.venv/bin/python -m experiments.validate_realistic --only noise shared overhead # fresh seeds
-.venv/bin/python -m experiments.run_belief_divergence                         # belief divergence, K=10 / clustered
-```
-
-| Paper item | Produced by | Results |
+| Paper item | Produced by | Results (`results_r2/`) |
 |---|---|---|
-| Main result, fresh-seed validation (Table IV) and frozen points (Table XIII) | `experiments/validate_headline.py`, `experiments/plot_revision.py` | `results/rev_validation.json` |
-| Representations (Table V), SNR sweep (Figure 4) | `experiments/run_all.py`, `experiments/plot.py` | `results/default.json`, `results/snr.json` |
-| Rescue frontiers (Figure 2), value functions (Table VI) | `experiments/run_revision.py`, `experiments/run_belief_divergence.py` | `results/rev_*.json`, `results/belief_divergence.jsonl` |
-| Scheduler structure (Section IV) | `experiments/analyze_theory.py` | `results/theory.json` |
-| Value accuracy (Table VII, Figure 3) | `experiments/run_realistic.py`, `experiments/validate_realistic.py` | `results/noise.jsonl.gz`, `results/validate_noise.json` |
-| Packet overhead and total cost (Tables IX, X) | same | `results/overhead.jsonl.gz`, `results/validate_overhead.json` |
-| Shared uplink (Table XI, Figure 5) | same | `results/shared.jsonl.gz`, `results/validate_shared.json` |
-| LLM teams (Table XII) | `experiments/run_llm.py`, `experiments/run_llm_extended.py` | `results/llm_mixed.jsonl`, `results/llm_extended.jsonl` |
+| Main comparison (Table III) | `run_c.py`, `run_c_extra.py`, `report_c.py` | `c_final`, `c_extra`, `c_summary_all.json` |
+| Tuned competitors at their operating points | `run_s.py`, `run_s_runs.py` | `s_sweep`, `s_refine`, `s_frozen.json` |
+| Mission objective (Table IV) | `run_c_side.py objective`, `check_periodic_objective.py`, `check_search_objective.py`, `report_objective_ranks.py`, `check_objective_split.py` | `c_objective*`, `s_objective*`, `objective_inference.json` |
+| Outcome versus channel uses (Figure 2) | `run_c_side.py sweep`, `report_c.py` | `c_sweep`, `s_sweep`, `v_learned_sweep` |
+| One decision replaced, confirmation weight | `run_c_side.py vtune` / `vfinal` / `vreport` | `c_vtune`, `c_vfinal`, `c_vsummary.json` |
+| Unseen conditions | `run_c_transfer.py` | `c_transfer`, `c_transfer_summary.json` |
+| Value errors, overheads (Table V), resource blocks, shared uplink | `run_main.py`, `run_side_v.py`, `run_c_side.py side`, `report_second_c.py` | `main_*`, `side_v_*`, `c_side_*`, `validate_c_*.json` |
+| LLM teams | `run_llm_main.py` | `llm_main.jsonl`, `llm_cache/` |
+| Equal-budget dispatch | `dispatch_schednet.py`, `check_dispatch_large.py` | `dispatch/`, `dispatch_large.json` |
+| Learned schedulers (training) | `train_learned.py`, `train_schednet.py` | `learned/` |
+
+To simulate again, run the scripts in the second column (`python -m gosc_ext.<name>`; the
+phases are listed in each file). They resume from the stored rows, so work in a copy
+without the corresponding output files. The complete campaign takes days on a laptop.
 
 ## LLM agents
 
-Agents 0, 2 and 4 can be driven by an open-source LLM served locally by
-[Ollama](https://ollama.com) (Qwen2.5-3B, Llama-3.2-3B and Qwen2.5-7B in the paper). Every
-LLM decision is cached, keyed by model and prompt, so the LLM missions replay exactly
-without Ollama. To query the models again:
+Three of the six agents can be driven by an open-source LLM served locally by
+[Ollama](https://ollama.com) (Qwen2.5-3B and Llama-3.2-3B in the paper). Every LLM decision
+is cached, keyed by model and prompt. The LLM missions therefore replay without Ollama. To
+query the models again:
 
 ```bash
 ollama serve &
-ollama pull qwen2.5:3b && ollama pull llama3.2:3b && ollama pull qwen2.5:7b
-.venv/bin/python -m experiments.run_llm --seeds 50 --teams planner mixed
-.venv/bin/python -m experiments.run_llm_extended --seeds 50 --teams mixed_llama
-.venv/bin/python -m experiments.run_llm_extended --seeds 30 --teams mixed_qwen7b
+ollama pull qwen2.5:3b && ollama pull llama3.2:3b
+.venv/bin/python -m gosc_ext.run_llm_main
 ```
-
-The extended LLM runner aborts if any LLM call fails, so an unreachable server can never
-silently turn LLM agents into planners.
 
 ## Reproducibility notes
 
-- Hyper-parameters were fixed on calibration seeds 1000-1079; all reported results use the
-  disjoint evaluation seeds 0-99 and, for frozen operating points, fresh seeds 3000-3099.
+- The main comparison is the fourth of its kind. Earlier comparisons led to changes of the
+  method and of the baselines, each developed on separate seeds. The scheduler was not
+  changed after the fourth. The earlier final results are included (`delay_final`,
+  `v_final`, `s_final`).
+- Seeds: tuning 20001000-20001199 (GOSC, MAPPO) and 0-99 with 12000-12099 (other
+  baselines); main comparison 21000000-21000399; mission objective 14000-14099; unseen
+  conditions 22000000-22000099; dispatch 700001-700009.
+- Seeds 14000-14099 never served to choose a price, but earlier versions of GOSC had been
+  evaluated on them.
 - For a given seed, every scheme sees the same survivors and launch positions (common
   random numbers).
-- With default settings, `gosc/realistic.py` reproduces the base simulator exactly; this is
-  checked by `tests/test_realistic.py` (for example, seed 0 with GOSC: 122 slots, 13,304
-  channel uses).
+- With default settings, `gosc_ext/sim.py` reproduces the base simulator exactly
+  (`tests_ext/test_ext.py`).
+- The comments call the first evaluation, in `gosc/`, `experiments/` and `results/`, "the
+  journal" simulator and results.
 
 ## License
 

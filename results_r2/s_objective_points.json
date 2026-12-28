@@ -1,0 +1,1058 @@
+{
+ "search-W100/gosc_goodrate_v/0.0003": [
+  "gosc_goodrate",
+  "eta3e-06"
+ ],
+ "search-W100/gosc_goodrate_v/0.001": [
+  "gosc_goodrate",
+  "eta3e-06"
+ ],
+ "search-W100/gosc_goodrate_v/0.003": [
+  "gosc_goodrate",
+  "eta3e-05"
+ ],
+ "search-W100/gosc_goodrate_v/0.01": [
+  "gosc_goodrate",
+  "eta0.001"
+ ],
+ "search-W100/periodic/0.0003": [
+  "sem_ras",
+  "k2/th0.02"
+ ],
+ "search-W100/periodic/0.001": [
+  "sem_ras",
+  "k2/th0.02"
+ ],
+ "search-W100/periodic/0.003": [
+  "sem_raf",
+  "k4"
+ ],
+ "search-W100/periodic/0.01": [
+  "sem_ras",
+  "k8/th1.0"
+ ],
+ "search-W100/whittle/0.0003": [
+  "whittle",
+  "eta0.01"
+ ],
+ "search-W100/whittle/0.001": [
+  "whittle",
+  "eta0.01"
+ ],
+ "search-W100/whittle/0.003": [
+  "whittle",
+  "eta0.17"
+ ],
+ "search-W100/whittle/0.01": [
+  "whittle",
+  "eta3.0"
+ ],
+ "search-W100/aoii/0.0003": [
+  "aoii",
+  "eta0.001"
+ ],
+ "search-W100/aoii/0.001": [
+  "aoii",
+  "eta0.0055"
+ ],
+ "search-W100/aoii/0.003": [
+  "aoii",
+  "eta0.017"
+ ],
+ "search-W100/aoii/0.01": [
+  "aoii",
+  "eta0.55"
+ ],
+ "search-W100/learned/0.0003": [
+  "learned_s2",
+  "eta0.0001"
+ ],
+ "search-W100/learned/0.001": [
+  "learned_s2",
+  "eta0.00072"
+ ],
+ "search-W100/learned/0.003": [
+  "learned_s2",
+  "eta0.01"
+ ],
+ "search-W100/learned/0.01": [
+  "learned_s2",
+  "eta0.01"
+ ],
+ "search-W100/tom2c/0.0003": [
+  "tom2c",
+  "eta0.01"
+ ],
+ "search-W100/tom2c/0.001": [
+  "tom2c",
+  "eta0.01"
+ ],
+ "search-W100/tom2c/0.003": [
+  "tom2c",
+  "eta1.3"
+ ],
+ "search-W100/tom2c/0.01": [
+  "tom2c",
+  "eta1.3"
+ ],
+ "search-W100/schednet/0.0003": [
+  "schednet_s1",
+  "k103"
+ ],
+ "search-W100/schednet/0.001": [
+  "schednet_s1",
+  "k103"
+ ],
+ "search-W100/schednet/0.003": [
+  "schednet_s1",
+  "k201"
+ ],
+ "search-W100/schednet/0.01": [
+  "schednet_s1",
+  "k803"
+ ],
+ "search-W100/periodic_good_v/0.0003": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "search-W100/periodic_good_v/0.001": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "search-W100/periodic_good_v/0.003": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "search-W100/periodic_good_v/0.01": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "search-W100/aoi_good_v/0.0003": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "search-W100/aoi_good_v/0.001": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "search-W100/aoi_good_v/0.003": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "search-W100/aoi_good_v/0.01": [
+  "aoi_good_v",
+  "k8"
+ ],
+ "search-W100/gosc_convrate_v/0.0003": [
+  "gosc_convrate",
+  "eta3e-06"
+ ],
+ "search-W100/gosc_convrate_v/0.001": [
+  "gosc_convrate",
+  "eta3e-06"
+ ],
+ "search-W100/gosc_convrate_v/0.003": [
+  "gosc_convrate",
+  "eta0.0003"
+ ],
+ "search-W100/gosc_convrate_v/0.01": [
+  "gosc_convrate",
+  "eta0.0003"
+ ],
+ "search-W100/gosc_v/0.0003": [
+  "gosc",
+  "eta0.0"
+ ],
+ "search-W100/gosc_v/0.001": [
+  "gosc",
+  "eta5.5e-06"
+ ],
+ "search-W100/gosc_v/0.003": [
+  "gosc",
+  "eta0.001"
+ ],
+ "search-W100/gosc_v/0.01": [
+  "gosc",
+  "eta0.001"
+ ],
+ "search-K10/gosc_goodrate_v/0.0003": [
+  "gosc_goodrate",
+  "eta1.7e-05"
+ ],
+ "search-K10/gosc_goodrate_v/0.001": [
+  "gosc_goodrate",
+  "eta1.7e-05"
+ ],
+ "search-K10/gosc_goodrate_v/0.003": [
+  "gosc_goodrate",
+  "eta0.001"
+ ],
+ "search-K10/gosc_goodrate_v/0.01": [
+  "gosc_goodrate",
+  "eta0.001"
+ ],
+ "search-K10/periodic/0.0003": [
+  "sem_ra",
+  "k2"
+ ],
+ "search-K10/periodic/0.001": [
+  "sem_ras",
+  "k4/th0.05"
+ ],
+ "search-K10/periodic/0.003": [
+  "sem_ras",
+  "k8/th1.0"
+ ],
+ "search-K10/periodic/0.01": [
+  "sem_ras",
+  "k8/th1.0"
+ ],
+ "search-K10/whittle/0.0003": [
+  "whittle",
+  "eta0.055"
+ ],
+ "search-K10/whittle/0.001": [
+  "whittle",
+  "eta0.055"
+ ],
+ "search-K10/whittle/0.003": [
+  "whittle",
+  "eta0.1"
+ ],
+ "search-K10/whittle/0.01": [
+  "whittle",
+  "eta3.0"
+ ],
+ "search-K10/aoii/0.0003": [
+  "aoii",
+  "eta0.001"
+ ],
+ "search-K10/aoii/0.001": [
+  "aoii",
+  "eta0.03"
+ ],
+ "search-K10/aoii/0.003": [
+  "aoii",
+  "eta0.1"
+ ],
+ "search-K10/aoii/0.01": [
+  "aoii",
+  "eta0.1"
+ ],
+ "search-K10/learned/0.0003": [
+  "learned_s2",
+  "eta0.000268"
+ ],
+ "search-K10/learned/0.001": [
+  "learned_s2",
+  "eta0.000518"
+ ],
+ "search-K10/learned/0.003": [
+  "learned_s2",
+  "eta0.00193"
+ ],
+ "search-K10/learned/0.01": [
+  "learned_s2",
+  "eta0.00373"
+ ],
+ "search-K10/tom2c/0.0003": [
+  "tom2c",
+  "eta0.03"
+ ],
+ "search-K10/tom2c/0.001": [
+  "tom2c",
+  "eta1.3"
+ ],
+ "search-K10/tom2c/0.003": [
+  "tom2c",
+  "eta1.3"
+ ],
+ "search-K10/tom2c/0.01": [
+  "tom2c",
+  "eta1.3"
+ ],
+ "search-K10/schednet/0.0003": [
+  "schednet_s1",
+  "k102"
+ ],
+ "search-K10/schednet/0.001": [
+  "schednet_s1",
+  "k102"
+ ],
+ "search-K10/schednet/0.003": [
+  "schednet_s1",
+  "k202"
+ ],
+ "search-K10/schednet/0.01": [
+  "schednet_s1",
+  "k201"
+ ],
+ "search-K10/periodic_good_v/0.0003": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "search-K10/periodic_good_v/0.001": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "search-K10/periodic_good_v/0.003": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "search-K10/periodic_good_v/0.01": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "search-K10/aoi_good_v/0.0003": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "search-K10/aoi_good_v/0.001": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "search-K10/aoi_good_v/0.003": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "search-K10/aoi_good_v/0.01": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "search-K10/gosc_convrate_v/0.0003": [
+  "gosc_convrate",
+  "eta1.7e-05"
+ ],
+ "search-K10/gosc_convrate_v/0.001": [
+  "gosc_convrate",
+  "eta0.00055"
+ ],
+ "search-K10/gosc_convrate_v/0.003": [
+  "gosc_convrate",
+  "eta0.00055"
+ ],
+ "search-K10/gosc_convrate_v/0.01": [
+  "gosc_convrate",
+  "eta0.001"
+ ],
+ "search-K10/gosc_v/0.0003": [
+  "gosc",
+  "eta1.7e-05"
+ ],
+ "search-K10/gosc_v/0.001": [
+  "gosc",
+  "eta0.0001"
+ ],
+ "search-K10/gosc_v/0.003": [
+  "gosc",
+  "eta0.0003"
+ ],
+ "search-K10/gosc_v/0.01": [
+  "gosc",
+  "eta0.001"
+ ],
+ "search-clustered/gosc_goodrate_v/0.0003": [
+  "gosc_goodrate",
+  "eta3e-06"
+ ],
+ "search-clustered/gosc_goodrate_v/0.001": [
+  "gosc_goodrate",
+  "eta3e-06"
+ ],
+ "search-clustered/gosc_goodrate_v/0.003": [
+  "gosc_goodrate",
+  "eta3e-05"
+ ],
+ "search-clustered/gosc_goodrate_v/0.01": [
+  "gosc_goodrate",
+  "eta0.0003"
+ ],
+ "search-clustered/periodic/0.0003": [
+  "sem_ras",
+  "k2/th0.02"
+ ],
+ "search-clustered/periodic/0.001": [
+  "sem_ras",
+  "k4/th0.1"
+ ],
+ "search-clustered/periodic/0.003": [
+  "sem_ras",
+  "k4/th0.1"
+ ],
+ "search-clustered/periodic/0.01": [
+  "sem_ras",
+  "k8/th1.0"
+ ],
+ "search-clustered/whittle/0.0003": [
+  "whittle",
+  "eta0.055"
+ ],
+ "search-clustered/whittle/0.001": [
+  "whittle",
+  "eta0.055"
+ ],
+ "search-clustered/whittle/0.003": [
+  "whittle",
+  "eta0.055"
+ ],
+ "search-clustered/whittle/0.01": [
+  "whittle",
+  "eta0.17"
+ ],
+ "search-clustered/aoii/0.0003": [
+  "aoii",
+  "eta0.0017"
+ ],
+ "search-clustered/aoii/0.001": [
+  "aoii",
+  "eta0.01"
+ ],
+ "search-clustered/aoii/0.003": [
+  "aoii",
+  "eta0.01"
+ ],
+ "search-clustered/aoii/0.01": [
+  "aoii",
+  "eta0.1"
+ ],
+ "search-clustered/learned/0.0003": [
+  "learned_s2",
+  "eta0.0001"
+ ],
+ "search-clustered/learned/0.001": [
+  "learned_s2",
+  "eta0.0001"
+ ],
+ "search-clustered/learned/0.003": [
+  "learned_s2",
+  "eta0.000518"
+ ],
+ "search-clustered/learned/0.01": [
+  "learned_s2",
+  "eta0.0072"
+ ],
+ "search-clustered/tom2c/0.0003": [
+  "tom2c",
+  "eta0.3"
+ ],
+ "search-clustered/tom2c/0.001": [
+  "tom2c",
+  "eta0.3"
+ ],
+ "search-clustered/tom2c/0.003": [
+  "tom2c",
+  "eta0.3"
+ ],
+ "search-clustered/tom2c/0.01": [
+  "tom2c",
+  "eta1.0"
+ ],
+ "search-clustered/schednet/0.0003": [
+  "schednet_s1",
+  "k102"
+ ],
+ "search-clustered/schednet/0.001": [
+  "schednet_s1",
+  "k101"
+ ],
+ "search-clustered/schednet/0.003": [
+  "schednet_s1",
+  "k101"
+ ],
+ "search-clustered/schednet/0.01": [
+  "schednet_s1",
+  "k803"
+ ],
+ "search-clustered/periodic_good_v/0.0003": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "search-clustered/periodic_good_v/0.001": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "search-clustered/periodic_good_v/0.003": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "search-clustered/periodic_good_v/0.01": [
+  "periodic_good_v",
+  "k16"
+ ],
+ "search-clustered/aoi_good_v/0.0003": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "search-clustered/aoi_good_v/0.001": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "search-clustered/aoi_good_v/0.003": [
+  "aoi_good_v",
+  "k8"
+ ],
+ "search-clustered/aoi_good_v/0.01": [
+  "aoi_good_v",
+  "k8"
+ ],
+ "search-clustered/gosc_convrate_v/0.0003": [
+  "gosc_convrate",
+  "eta0.0"
+ ],
+ "search-clustered/gosc_convrate_v/0.001": [
+  "gosc_convrate",
+  "eta0.0"
+ ],
+ "search-clustered/gosc_convrate_v/0.003": [
+  "gosc_convrate",
+  "eta1.7e-05"
+ ],
+ "search-clustered/gosc_convrate_v/0.01": [
+  "gosc_convrate",
+  "eta0.00055"
+ ],
+ "search-clustered/gosc_v/0.0003": [
+  "gosc",
+  "eta5.5e-06"
+ ],
+ "search-clustered/gosc_v/0.001": [
+  "gosc",
+  "eta5.5e-06"
+ ],
+ "search-clustered/gosc_v/0.003": [
+  "gosc",
+  "eta5.5e-05"
+ ],
+ "search-clustered/gosc_v/0.01": [
+  "gosc",
+  "eta0.0003"
+ ],
+ "rescue-W100/gosc_goodrate_v/3e-05": [
+  "gosc_goodrate_v",
+  "eta1e-05"
+ ],
+ "rescue-W100/gosc_goodrate_v/0.0001": [
+  "gosc_goodrate_v",
+  "eta5.5e-05"
+ ],
+ "rescue-W100/gosc_goodrate_v/0.0003": [
+  "gosc_goodrate_v",
+  "eta0.001"
+ ],
+ "rescue-W100/gosc_goodrate_v/0.001": [
+  "gosc_goodrate_v",
+  "eta0.001"
+ ],
+ "rescue-W100/periodic/3e-05": [
+  "sem_raf",
+  "k4"
+ ],
+ "rescue-W100/periodic/0.0001": [
+  "sem_ras_nc",
+  "k8/th1.0"
+ ],
+ "rescue-W100/periodic/0.0003": [
+  "sem_ras_nc",
+  "k8/th1.0"
+ ],
+ "rescue-W100/periodic/0.001": [
+  "sem_ras_nc",
+  "k8/th1.0"
+ ],
+ "rescue-W100/whittle/3e-05": [
+  "whittle",
+  "eta0.1"
+ ],
+ "rescue-W100/whittle/0.0001": [
+  "whittle_nc",
+  "eta0.3"
+ ],
+ "rescue-W100/whittle/0.0003": [
+  "whittle",
+  "eta1.7"
+ ],
+ "rescue-W100/whittle/0.001": [
+  "whittle",
+  "eta10.0"
+ ],
+ "rescue-W100/aoii/3e-05": [
+  "aoii",
+  "eta0.0055"
+ ],
+ "rescue-W100/aoii/0.0001": [
+  "aoii",
+  "eta0.055"
+ ],
+ "rescue-W100/aoii/0.0003": [
+  "aoii",
+  "eta0.55"
+ ],
+ "rescue-W100/aoii/0.001": [
+  "aoii",
+  "eta1.7"
+ ],
+ "rescue-W100/learned/3e-05": [
+  "learned_s4",
+  "eta3.73e-05"
+ ],
+ "rescue-W100/learned/0.0001": [
+  "learned_s4",
+  "eta5.18e-05"
+ ],
+ "rescue-W100/learned/0.0003": [
+  "learned_s4",
+  "eta0.000268"
+ ],
+ "rescue-W100/learned/0.001": [
+  "learned_s4",
+  "eta0.000268"
+ ],
+ "rescue-W100/tom2c/3e-05": [
+  "tom2c",
+  "eta1.0"
+ ],
+ "rescue-W100/tom2c/0.0001": [
+  "tom2c",
+  "eta1.0"
+ ],
+ "rescue-W100/tom2c/0.0003": [
+  "tom2c",
+  "eta1.3"
+ ],
+ "rescue-W100/tom2c/0.001": [
+  "tom2c",
+  "eta3.0"
+ ],
+ "rescue-W100/schednet/3e-05": [
+  "schednet_s2",
+  "k103"
+ ],
+ "rescue-W100/schednet/0.0001": [
+  "schednet_s2",
+  "k403"
+ ],
+ "rescue-W100/schednet/0.0003": [
+  "schednet_s2",
+  "k401"
+ ],
+ "rescue-W100/schednet/0.001": [
+  "schednet_s2",
+  "k801"
+ ],
+ "rescue-W100/periodic_good_v/3e-05": [
+  "periodic_good_v",
+  "k4"
+ ],
+ "rescue-W100/periodic_good_v/0.0001": [
+  "periodic_good_v",
+  "k4"
+ ],
+ "rescue-W100/periodic_good_v/0.0003": [
+  "periodic_good_v",
+  "k8"
+ ],
+ "rescue-W100/periodic_good_v/0.001": [
+  "periodic_good_v",
+  "k8"
+ ],
+ "rescue-W100/aoi_good_v/3e-05": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "rescue-W100/aoi_good_v/0.0001": [
+  "aoi_good_v",
+  "k4"
+ ],
+ "rescue-W100/aoi_good_v/0.0003": [
+  "aoi_good_v",
+  "k4"
+ ],
+ "rescue-W100/aoi_good_v/0.001": [
+  "aoi_good_v",
+  "k16"
+ ],
+ "rescue-W100/gosc_convrate_v/3e-05": [
+  "gosc_convrate_v",
+  "eta1.7e-05"
+ ],
+ "rescue-W100/gosc_convrate_v/0.0001": [
+  "gosc_convrate_v",
+  "eta0.00017"
+ ],
+ "rescue-W100/gosc_convrate_v/0.0003": [
+  "gosc_convrate_v",
+  "eta0.001"
+ ],
+ "rescue-W100/gosc_convrate_v/0.001": [
+  "gosc_convrate_v",
+  "eta0.001"
+ ],
+ "rescue-W100/gosc_v/3e-05": [
+  "gosc_v",
+  "eta3e-05"
+ ],
+ "rescue-W100/gosc_v/0.0001": [
+  "gosc_v",
+  "eta0.00055"
+ ],
+ "rescue-W100/gosc_v/0.0003": [
+  "gosc_v",
+  "eta0.00055"
+ ],
+ "rescue-W100/gosc_v/0.001": [
+  "gosc_v",
+  "eta0.003"
+ ],
+ "rescue-W50/gosc_goodrate_v/3e-05": [
+  "gosc_goodrate_v",
+  "eta1.7e-05"
+ ],
+ "rescue-W50/gosc_goodrate_v/0.0001": [
+  "gosc_goodrate_v",
+  "eta0.00017"
+ ],
+ "rescue-W50/gosc_goodrate_v/0.0003": [
+  "gosc_goodrate_v",
+  "eta0.001"
+ ],
+ "rescue-W50/gosc_goodrate_v/0.001": [
+  "gosc_goodrate_v",
+  "eta0.001"
+ ],
+ "rescue-W50/periodic/3e-05": [
+  "sem_raf_nc",
+  "k4"
+ ],
+ "rescue-W50/periodic/0.0001": [
+  "sem_ras_nc",
+  "k8/th1.0"
+ ],
+ "rescue-W50/periodic/0.0003": [
+  "sem_ras_nc",
+  "k8/th1.0"
+ ],
+ "rescue-W50/periodic/0.001": [
+  "sem_ras_nc",
+  "k8/th1.0"
+ ],
+ "rescue-W50/whittle/3e-05": [
+  "whittle",
+  "eta0.1"
+ ],
+ "rescue-W50/whittle/0.0001": [
+  "whittle_nc",
+  "eta0.3"
+ ],
+ "rescue-W50/whittle/0.0003": [
+  "whittle",
+  "eta1.7"
+ ],
+ "rescue-W50/whittle/0.001": [
+  "whittle",
+  "eta10.0"
+ ],
+ "rescue-W50/aoii/3e-05": [
+  "aoii",
+  "eta0.01"
+ ],
+ "rescue-W50/aoii/0.0001": [
+  "aoii",
+  "eta0.1"
+ ],
+ "rescue-W50/aoii/0.0003": [
+  "aoii",
+  "eta1.0"
+ ],
+ "rescue-W50/aoii/0.001": [
+  "aoii",
+  "eta3.0"
+ ],
+ "rescue-W50/learned/3e-05": [
+  "learned_s4",
+  "eta3.73e-05"
+ ],
+ "rescue-W50/learned/0.0001": [
+  "learned_s4",
+  "eta0.000268"
+ ],
+ "rescue-W50/learned/0.0003": [
+  "learned_s4",
+  "eta0.000268"
+ ],
+ "rescue-W50/learned/0.001": [
+  "learned_s4",
+  "eta0.000268"
+ ],
+ "rescue-W50/tom2c/3e-05": [
+  "tom2c",
+  "eta0.1"
+ ],
+ "rescue-W50/tom2c/0.0001": [
+  "tom2c",
+  "eta1.0"
+ ],
+ "rescue-W50/tom2c/0.0003": [
+  "tom2c",
+  "eta1.0"
+ ],
+ "rescue-W50/tom2c/0.001": [
+  "tom2c",
+  "eta2.2"
+ ],
+ "rescue-W50/schednet/3e-05": [
+  "schednet_s2",
+  "k102"
+ ],
+ "rescue-W50/schednet/0.0001": [
+  "schednet_s2",
+  "k101"
+ ],
+ "rescue-W50/schednet/0.0003": [
+  "schednet_s2",
+  "k201"
+ ],
+ "rescue-W50/schednet/0.001": [
+  "schednet_s2",
+  "k401"
+ ],
+ "rescue-W50/periodic_good_v/3e-05": [
+  "periodic_good_v",
+  "k1"
+ ],
+ "rescue-W50/periodic_good_v/0.0001": [
+  "periodic_good_v",
+  "k1"
+ ],
+ "rescue-W50/periodic_good_v/0.0003": [
+  "periodic_good_v",
+  "k4"
+ ],
+ "rescue-W50/periodic_good_v/0.001": [
+  "periodic_good_v",
+  "k4"
+ ],
+ "rescue-W50/aoi_good_v/3e-05": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "rescue-W50/aoi_good_v/0.0001": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "rescue-W50/aoi_good_v/0.0003": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "rescue-W50/aoi_good_v/0.001": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "rescue-W50/gosc_convrate_v/3e-05": [
+  "gosc_convrate_v",
+  "eta3e-06"
+ ],
+ "rescue-W50/gosc_convrate_v/0.0001": [
+  "gosc_convrate_v",
+  "eta0.001"
+ ],
+ "rescue-W50/gosc_convrate_v/0.0003": [
+  "gosc_convrate_v",
+  "eta0.001"
+ ],
+ "rescue-W50/gosc_convrate_v/0.001": [
+  "gosc_convrate_v",
+  "eta0.001"
+ ],
+ "rescue-W50/gosc_v/3e-05": [
+  "gosc_v",
+  "eta1.7e-05"
+ ],
+ "rescue-W50/gosc_v/0.0001": [
+  "gosc_v",
+  "eta5.5e-05"
+ ],
+ "rescue-W50/gosc_v/0.0003": [
+  "gosc_v",
+  "eta0.00055"
+ ],
+ "rescue-W50/gosc_v/0.001": [
+  "gosc_v",
+  "eta0.001"
+ ],
+ "rescue-snr-5/gosc_goodrate_v/3e-05": [
+  "gosc_goodrate_v",
+  "eta1.7e-05"
+ ],
+ "rescue-snr-5/gosc_goodrate_v/0.0001": [
+  "gosc_goodrate_v",
+  "eta0.00017"
+ ],
+ "rescue-snr-5/gosc_goodrate_v/0.0003": [
+  "gosc_goodrate_v",
+  "eta0.0017"
+ ],
+ "rescue-snr-5/gosc_goodrate_v/0.001": [
+  "gosc_goodrate_v",
+  "eta0.01"
+ ],
+ "rescue-snr-5/periodic/3e-05": [
+  "sem_ras_nc",
+  "k8/th1.0"
+ ],
+ "rescue-snr-5/periodic/0.0001": [
+  "sem_ras_nc",
+  "k8/th1.0"
+ ],
+ "rescue-snr-5/periodic/0.0003": [
+  "sem_ras_nc",
+  "k8/th1.0"
+ ],
+ "rescue-snr-5/periodic/0.001": [
+  "sem_ras_nc",
+  "k8/th1.0"
+ ],
+ "rescue-snr-5/whittle/3e-05": [
+  "whittle_nc",
+  "eta0.055"
+ ],
+ "rescue-snr-5/whittle/0.0001": [
+  "whittle",
+  "eta0.55"
+ ],
+ "rescue-snr-5/whittle/0.0003": [
+  "whittle",
+  "eta10.0"
+ ],
+ "rescue-snr-5/whittle/0.001": [
+  "whittle",
+  "eta10.0"
+ ],
+ "rescue-snr-5/aoii/3e-05": [
+  "aoii",
+  "eta0.03"
+ ],
+ "rescue-snr-5/aoii/0.0001": [
+  "aoii",
+  "eta0.17"
+ ],
+ "rescue-snr-5/aoii/0.0003": [
+  "aoii",
+  "eta3.0"
+ ],
+ "rescue-snr-5/aoii/0.001": [
+  "aoii",
+  "eta3.0"
+ ],
+ "rescue-snr-5/learned/3e-05": [
+  "learned_s4",
+  "eta5.18e-05"
+ ],
+ "rescue-snr-5/learned/0.0001": [
+  "learned_s4",
+  "eta5.18e-05"
+ ],
+ "rescue-snr-5/learned/0.0003": [
+  "learned_s4",
+  "eta0.000268"
+ ],
+ "rescue-snr-5/learned/0.001": [
+  "learned_s4",
+  "eta0.000268"
+ ],
+ "rescue-snr-5/tom2c/3e-05": [
+  "tom2c",
+  "eta0.3"
+ ],
+ "rescue-snr-5/tom2c/0.0001": [
+  "tom2c",
+  "eta1.7"
+ ],
+ "rescue-snr-5/tom2c/0.0003": [
+  "tom2c",
+  "eta3.0"
+ ],
+ "rescue-snr-5/tom2c/0.001": [
+  "tom2c",
+  "eta3.0"
+ ],
+ "rescue-snr-5/schednet/3e-05": [
+  "schednet_s2",
+  "k202"
+ ],
+ "rescue-snr-5/schednet/0.0001": [
+  "schednet_s2",
+  "k402"
+ ],
+ "rescue-snr-5/schednet/0.0003": [
+  "schednet_s2",
+  "k801"
+ ],
+ "rescue-snr-5/schednet/0.001": [
+  "schednet_s2",
+  "k801"
+ ],
+ "rescue-snr-5/periodic_good_v/3e-05": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "rescue-snr-5/periodic_good_v/0.0001": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "rescue-snr-5/periodic_good_v/0.0003": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "rescue-snr-5/periodic_good_v/0.001": [
+  "periodic_good_v",
+  "k2"
+ ],
+ "rescue-snr-5/aoi_good_v/3e-05": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "rescue-snr-5/aoi_good_v/0.0001": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "rescue-snr-5/aoi_good_v/0.0003": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "rescue-snr-5/aoi_good_v/0.001": [
+  "aoi_good_v",
+  "k2"
+ ],
+ "rescue-snr-5/gosc_convrate_v/3e-05": [
+  "gosc_convrate_v",
+  "eta1.7e-05"
+ ],
+ "rescue-snr-5/gosc_convrate_v/0.0001": [
+  "gosc_convrate_v",
+  "eta0.001"
+ ],
+ "rescue-snr-5/gosc_convrate_v/0.0003": [
+  "gosc_convrate_v",
+  "eta0.001"
+ ],
+ "rescue-snr-5/gosc_convrate_v/0.001": [
+  "gosc_convrate_v",
+  "eta0.01"
+ ],
+ "rescue-snr-5/gosc_v/3e-05": [
+  "gosc_v",
+  "eta3e-05"
+ ],
+ "rescue-snr-5/gosc_v/0.0001": [
+  "gosc_v",
+  "eta0.0017"
+ ],
+ "rescue-snr-5/gosc_v/0.0003": [
+  "gosc_v",
+  "eta0.0017"
+ ],
+ "rescue-snr-5/gosc_v/0.001": [
+  "gosc_v",
+  "eta0.01"
+ ]
+}

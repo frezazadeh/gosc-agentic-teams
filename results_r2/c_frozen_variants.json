@@ -1,0 +1,157 @@
+{
+ "search-W100/c_joint": [
+  "c_joint",
+  "eta2.21e-05",
+  8494.62
+ ],
+ "search-W100/c_per3.9": [
+  "c_per3.9",
+  "k4",
+  13670.235
+ ],
+ "search-W100/c_age3.9": [
+  "c_age3.9",
+  "k6",
+  13397.19
+ ],
+ "search-K10/c_conv": [
+  "c_conv",
+  "eta1.365e-05",
+  10460.775
+ ],
+ "search-K10/c_joint": [
+  "c_joint",
+  "eta0.0001365",
+  4457.725
+ ],
+ "search-K10/c_per3.9": [
+  "c_per3.9",
+  "k6",
+  15383.525
+ ],
+ "search-K10/c_age3.9": [
+  "c_age3.9",
+  "k2",
+  16164.0
+ ],
+ "search-clustered/c_joint": [
+  "c_joint",
+  "eta1.775e-05",
+  7782.24
+ ],
+ "search-clustered/c_per3.9": [
+  "c_per3.9",
+  "k4",
+  9892.31
+ ],
+ "search-clustered/c_age3.9": [
+  "c_age3.9",
+  "k8",
+  10018.815
+ ],
+ "rescue-W100/c_conv": [
+  "c_conv",
+  "eta0.006591",
+  536.39
+ ],
+ "rescue-W100/c_joint": [
+  "c_joint",
+  "eta0.009295",
+  311.02
+ ],
+ "rescue-W100/c_per3.9": [
+  "c_per3.9",
+  "k32",
+  14723.955
+ ],
+ "rescue-W100/c_age3.9": [
+  "c_age3.9",
+  "k32",
+  15030.23
+ ],
+ "rescue-W100/gosc_wnow": [
+  "gosc_wnow",
+  "eta0.005917",
+  339.535
+ ],
+ "rescue-W100/gosc_w0.01": [
+  "gosc_w0.01",
+  "eta0.007692",
+  252.91
+ ],
+ "rescue-W100/gosc_w0.1": [
+  "gosc_w0.1",
+  "eta0.005917",
+  330.205
+ ],
+ "rescue-W50/c_conv": [
+  "c_conv",
+  "eta0.00715",
+  367.575
+ ],
+ "rescue-W50/c_joint": [
+  "c_joint",
+  "eta0.009295",
+  288.965
+ ],
+ "rescue-W50/c_per3.9": [
+  "c_per3.9",
+  "k32",
+  14121.98
+ ],
+ "rescue-W50/c_age3.9": [
+  "c_age3.9",
+  "k32",
+  13774.5
+ ],
+ "rescue-W50/gosc_wnow": [
+  "gosc_wnow",
+  "eta0.005917",
+  338.425
+ ],
+ "rescue-W50/gosc_w0.01": [
+  "gosc_w0.01",
+  "eta0.007692",
+  253.18
+ ],
+ "rescue-W50/gosc_w0.1": [
+  "gosc_w0.1",
+  "eta0.005917",
+  329.365
+ ],
+ "rescue-snr-5/c_conv": [
+  "c_conv",
+  "eta0.003",
+  1539.955
+ ],
+ "rescue-snr-5/c_joint": [
+  "c_joint",
+  "eta0.00507",
+  1283.735
+ ],
+ "rescue-snr-5/c_per6.59": [
+  "c_per6.59",
+  "k32",
+  34155.885
+ ],
+ "rescue-snr-5/c_age6.59": [
+  "c_age6.59",
+  "k32",
+  38902.25
+ ],
+ "rescue-snr-5/gosc_wnow": [
+  "gosc_wnow",
+  "eta0.002692",
+  2547.215
+ ],
+ "rescue-snr-5/gosc_w0.01": [
+  "gosc_w0.01",
+  "eta0.00455",
+  933.61
+ ],
+ "rescue-snr-5/gosc_w0.1": [
+  "gosc_w0.1",
+  "eta0.00455",
+  1628.4
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "search-W100/gosc_w0.03": [
+  "gosc_w0.03",
+  "eta5.5e-06",
+  7990.73
+ ],
+ "search-W100/learned_s0": [
+  "learned_s0",
+  "eta0.0001924",
+  15721.94
+ ],
+ "search-W100/learned_s1": [
+  "learned_s1",
+  "eta0.000163",
+  15811.89
+ ],
+ "search-W100/learned_s2": [
+  "learned_s2",
+  "eta0.0002277",
+  14934.77
+ ],
+ "search-W100/learned_s3": [
+  "learned_s3",
+  "eta0.000118",
+  15111.155
+ ],
+ "search-W100/learned_s4": [
+  "learned_s4",
+  "eta9.983e-05",
+  15017.335
+ ],
+ "search-K10/gosc_w0.03": [
+  "gosc_w0.03",
+  "eta5.769e-05",
+  5298.58
+ ],
+ "search-K10/learned_s0": [
+  "learned_s0",
+  "eta0.000372",
+  16343.195
+ ],
+ "search-K10/learned_s1": [
+  "learned_s1",
+  "eta0.0008475",
+  10208.125
+ ],
+ "search-K10/learned_s2": [
+  "learned_s2",
+  "eta0.0003153",
+  12703.085
+ ],
+ "search-K10/learned_s3": [
+  "learned_s3",
+  "eta0.000268",
+  11295.39
+ ],
+ "search-K10/learned_s4": [
+  "learned_s4",
+  "eta0.0001925",
+  10757.515
+ ],
+ "search-clustered/gosc_w0.03": [
+  "gosc_w0.03",
+  "eta1.302e-05",
+  5328.135
+ ],
+ "search-clustered/learned_s0": [
+  "learned_s0",
+  "eta0.0008475",
+  7187.855
+ ],
+ "search-clustered/learned_s1": [
+  "learned_s1",
+  "eta0.0006102",
+  7259.895
+ ],
+ "search-clustered/learned_s2": [
+  "learned_s2",
+  "eta0.000439",
+  7447.76
+ ],
+ "search-clustered/learned_s3": [
+  "learned_s3",
+  "eta0.0003714",
+  6049.8
+ ],
+ "search-clustered/learned_s4": [
+  "learned_s4",
+  "eta0.0002271",
+  6476.52
+ ],
+ "rescue-W100/gosc_w0.03": [
+  "gosc_w0.03",
+  "eta0.007692",
+  294.9
+ ],
+ "rescue-W100/learned_s0": [
+  "learned_s0",
+  "eta0.000139",
+  487.215
+ ],
+ "rescue-W100/learned_s1": [
+  "learned_s1",
+  "eta0.000372",
+  431.205
+ ],
+ "rescue-W100/learned_s4": [
+  "learned_s4",
+  "eta0.0004382",
+  434.255
+ ],
+ "rescue-W50/gosc_w0.03": [
+  "gosc_w0.03",
+  "eta0.007692",
+  295.17
+ ],
+ "rescue-W50/learned_s0": [
+  "learned_s0",
+  "eta0.000139",
+  487.7
+ ],
+ "rescue-W50/learned_s1": [
+  "learned_s1",
+  "eta0.000372",
+  430.05
+ ],
+ "rescue-W50/learned_s4": [
+  "learned_s4",
+  "eta0.0004382",
+  433.445
+ ],
+ "rescue-snr-5/gosc_w0.03": [
+  "gosc_w0.03",
+  "eta0.00455",
+  1278.365
+ ],
+ "rescue-snr-5/learned_s0": [
+  "learned_s0",
+  "eta7.182e-05",
+  2856.325
+ ],
+ "rescue-snr-5/learned_s1": [
+  "learned_s1",
+  "eta0.0002679",
+  2587.94
+ ],
+ "rescue-snr-5/learned_s2": [
+  "learned_s2",
+  "eta0.0003752",
+  2387.325
+ ],
+ "rescue-snr-5/learned_s3": [
+  "learned_s3",
+  "eta0.0003742",
+  2397.11
+ ],
+ "rescue-snr-5/learned_s4": [
+  "learned_s4",
+  "eta0.0002679",
+  2613.55
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "search-W100/gosc_goodrate": [
+  "gosc_goodrate",
+  "eta3e-06"
+ ],
+ "search-W100/gosc": [
+  "gosc",
+  "eta1e-05"
+ ],
+ "search-W100/periodic_uep": [
+  "periodic_uep",
+  "k8/eta0.001"
+ ],
+ "search-W100/aoi_uep": [
+  "aoi_uep",
+  "k4/eta0.0001"
+ ],
+ "search-W100/whittle": [
+  "whittle",
+  "eta0.03"
+ ],
+ "search-W100/aoii": [
+  "aoii",
+  "eta0.001"
+ ],
+ "search-W100/periodic": [
+  "sem_raf",
+  "k4"
+ ],
+ "search-K10/gosc_goodrate": [
+  "gosc_goodrate",
+  "eta3e-05"
+ ],
+ "search-K10/gosc": [
+  "gosc",
+  "eta0.0003"
+ ],
+ "search-K10/gosc_convrate": [
+  "gosc_convrate",
+  "eta3e-05"
+ ],
+ "search-K10/periodic_uep": [
+  "periodic_uep",
+  "k4/eta0.001"
+ ],
+ "search-K10/aoi_uep": [
+  "aoi_uep",
+  "k4/eta0.001"
+ ],
+ "search-K10/whittle": [
+  "whittle",
+  "eta0.01"
+ ],
+ "search-K10/aoii": [
+  "aoii",
+  "eta0.003"
+ ],
+ "search-K10/periodic": [
+  "sem_ras",
+  "k4/th0.05"
+ ],
+ "search-clustered/gosc_goodrate": [
+  "gosc_goodrate",
+  "eta1e-05"
+ ],
+ "search-clustered/gosc": [
+  "gosc",
+  "eta3e-05"
+ ],
+ "search-clustered/gosc_convrate": [
+  "gosc_convrate",
+  "eta0.0"
+ ],
+ "search-clustered/periodic_uep": [
+  "periodic_uep",
+  "k8/eta0.001"
+ ],
+ "search-clustered/aoi_uep": [
+  "aoi_uep",
+  "k8/eta0.001"
+ ],
+ "search-clustered/whittle": [
+  "whittle",
+  "eta0.03"
+ ],
+ "search-clustered/aoii": [
+  "aoii",
+  "eta0.01"
+ ],
+ "search-clustered/periodic": [
+  "sem_ras",
+  "k4/th0.2"
+ ],
+ "rescue-W100/gosc_goodrate": [
+  "gosc_goodrate",
+  "eta0.001"
+ ],
+ "rescue-W100/gosc": [
+  "gosc",
+  "eta0.001"
+ ],
+ "rescue-W100/gosc_convrate": [
+  "gosc_convrate",
+  "eta0.0001"
+ ],
+ "rescue-W100/periodic_uep": [
+  "periodic_uep",
+  "k4/eta0.001"
+ ],
+ "rescue-W100/aoi_uep": [
+  "aoi_uep",
+  "k4/eta0.001"
+ ],
+ "rescue-W100/whittle": [
+  "whittle",
+  "eta0.3"
+ ],
+ "rescue-W100/aoii": [
+  "aoii",
+  "eta0.1"
+ ],
+ "rescue-W100/periodic": [
+  "sem_ras",
+  "k2/th1.0"
+ ],
+ "rescue-W50/gosc_goodrate": [
+  "gosc_goodrate",
+  "eta0.0003"
+ ],
+ "rescue-W50/gosc": [
+  "gosc",
+  "eta0.0003"
+ ],
+ "rescue-W50/gosc_convrate": [
+  "gosc_convrate",
+  "eta0.0001"
+ ],
+ "rescue-W50/periodic_uep": [
+  "periodic_uep",
+  "k16/eta0.001"
+ ],
+ "rescue-W50/aoi_uep": [
+  "aoi_uep",
+  "k4/eta0.0001"
+ ],
+ "rescue-W50/whittle": [
+  "whittle",
+  "eta0.3"
+ ],
+ "rescue-W50/aoii": [
+  "aoii",
+  "eta0.1"
+ ],
+ "rescue-W50/periodic": [
+  "sem_ras",
+  "k2/th1.0"
+ ],
+ "rescue-snr-5/gosc_goodrate": [
+  "gosc_goodrate",
+  "eta0.0003"
+ ],
+ "rescue-snr-5/gosc": [
+  "gosc",
+  "eta0.001"
+ ],
+ "rescue-snr-5/gosc_convrate": [
+  "gosc_convrate",
+  "eta0.0001"
+ ],
+ "rescue-snr-5/periodic_uep": [
+  "periodic_uep",
+  "k2/eta0.001"
+ ],
+ "rescue-snr-5/aoi_uep": [
+  "aoi_uep",
+  "k2/eta0.001"
+ ],
+ "rescue-snr-5/whittle": [
+  "whittle",
+  "eta0.1"
+ ],
+ "rescue-snr-5/aoii": [
+  "aoii",
+  "eta0.03"
+ ],
+ "rescue-snr-5/periodic": [
+  "sem_ras",
+  "k2/th1.0"
+ ]
+}

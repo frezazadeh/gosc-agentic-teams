@@ -1,0 +1,77 @@
+{
+ "rescue-W100/learnedc_3.9_s0": [
+  "learnedc_3.9_s0",
+  "eta0.000164",
+  389.56
+ ],
+ "rescue-W100/learnedc_3.9_s1": [
+  "learnedc_3.9_s1",
+  "eta0.0007213",
+  345.185
+ ],
+ "rescue-W100/learnedc_3.9_s2": [
+  "learnedc_3.9_s2",
+  "eta0.0008533",
+  289.12
+ ],
+ "rescue-W100/learnedc_3.9_s3": [
+  "learnedc_3.9_s3",
+  "eta0.0006112",
+  290.175
+ ],
+ "rescue-W100/learnedc_3.9_s4": [
+  "learnedc_3.9_s4",
+  "eta0.0008496",
+  347.32
+ ],
+ "rescue-W50/learnedc_3.9_s0": [
+  "learnedc_3.9_s0",
+  "eta0.000164",
+  389.56
+ ],
+ "rescue-W50/learnedc_3.9_s1": [
+  "learnedc_3.9_s1",
+  "eta0.0007213",
+  345.005
+ ],
+ "rescue-W50/learnedc_3.9_s2": [
+  "learnedc_3.9_s2",
+  "eta0.0008533",
+  289.12
+ ],
+ "rescue-W50/learnedc_3.9_s3": [
+  "learnedc_3.9_s3",
+  "eta0.0006112",
+  290.2
+ ],
+ "rescue-W50/learnedc_3.9_s4": [
+  "learnedc_3.9_s4",
+  "eta0.0008496",
+  347.14
+ ],
+ "rescue-snr-5/learnedc_6.59_s0": [
+  "learnedc_6.59_s0",
+  "eta0.0001392",
+  1431.24
+ ],
+ "rescue-snr-5/learnedc_6.59_s1": [
+  "learnedc_6.59_s1",
+  "eta0.0006129",
+  1432.405
+ ],
+ "rescue-snr-5/learnedc_6.59_s2": [
+  "learnedc_6.59_s2",
+  "eta0.0003752",
+  1338.58
+ ],
+ "rescue-snr-5/learnedc_6.59_s3": [
+  "learnedc_6.59_s3",
+  "eta0.0004415",
+  1329.945
+ ],
+ "rescue-snr-5/learnedc_6.59_s4": [
+  "learnedc_6.59_s4",
+  "eta0.0005194",
+  1431.665
+ ]
+}

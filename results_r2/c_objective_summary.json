@@ -1,0 +1,1130 @@
+{
+ "rescue-W100/3e-05": {
+  "gosc": 0.5498012,
+  "point": "eta3e-05",
+  "others": {
+   "gosc_goodrate_v": {
+    "scheme": "gosc_goodrate_v",
+    "point": "eta1e-05",
+    "J": 0.6689330999999998,
+    "lo": -0.01626075249999999,
+    "hi": 0.2513534299999998,
+    "verdict": "n.s."
+   },
+   "periodic": {
+    "scheme": "sem_raf",
+    "point": "k4",
+    "J": 0.8789245999999998,
+    "lo": 0.18942860500000006,
+    "hi": 0.46793946750000004,
+    "verdict": "gosc lower"
+   },
+   "whittle": {
+    "scheme": "whittle",
+    "point": "eta0.1",
+    "J": 0.7815574000000001,
+    "lo": 0.05877406500000003,
+    "hi": 0.4048118925000001,
+    "verdict": "gosc lower"
+   },
+   "aoii": {
+    "scheme": "aoii",
+    "point": "eta0.0055",
+    "J": 0.8371142000000001,
+    "lo": 0.14274840250000004,
+    "hi": 0.43569394499999997,
+    "verdict": "gosc lower"
+   },
+   "learned": {
+    "scheme": "learned_s4",
+    "point": "eta3.73e-05",
+    "J": 0.6987308,
+    "lo": -0.01333845249999998,
+    "hi": 0.3115207975,
+    "verdict": "n.s."
+   },
+   "tom2c": {
+    "scheme": "tom2c",
+    "point": "eta1.0",
+    "J": 0.6948179,
+    "lo": -0.022710440000000012,
+    "hi": 0.31539041749999996,
+    "verdict": "n.s."
+   },
+   "schednet": {
+    "scheme": "schednet_s2",
+    "point": "k103",
+    "J": 0.8704581,
+    "lo": 0.16341510750000005,
+    "hi": 0.47763236499999995,
+    "verdict": "gosc lower"
+   },
+   "periodic_good_v": {
+    "scheme": "periodic_good_v",
+    "point": "k4",
+    "J": 0.9343610000000001,
+    "lo": 0.24220158250000004,
+    "hi": 0.5253474499999999,
+    "verdict": "gosc lower"
+   },
+   "aoi_good_v": {
+    "scheme": "aoi_good_v",
+    "point": "k2",
+    "J": 0.8957808999999999,
+    "lo": 0.18690833000000004,
+    "hi": 0.50304471,
+    "verdict": "gosc lower"
+   },
+   "gosc_convrate_v": {
+    "scheme": "gosc_convrate_v",
+    "point": "eta1.7e-05",
+    "J": 0.8044565,
+    "lo": 0.0887483375,
+    "hi": 0.4286724325000001,
+    "verdict": "gosc lower"
+   },
+   "gosc_v": {
+    "scheme": "gosc_v",
+    "point": "eta3e-05",
+    "J": 0.7772876,
+    "lo": 0.07182472500000005,
+    "hi": 0.38473595,
+    "verdict": "gosc lower"
+   }
+  }
+ },
+ "rescue-W100/0.0001": {
+  "gosc": 0.9578469999999999,
+  "point": "eta0.0001",
+  "others": {
+   "gosc_goodrate_v": {
+    "scheme": "gosc_goodrate_v",
+    "point": "eta5.5e-05",
+    "J": 0.9508289999999999,
+    "lo": -0.17370817499999996,
+    "hi": 0.1636986499999998,
+    "verdict": "n.s."
+   },
+   "periodic": {
+    "scheme": "sem_ras_nc",
+    "point": "k8/th1.0",
+    "J": 1.628411,
+    "lo": 0.41186199999999995,
+    "hi": 0.9362272999999998,
+    "verdict": "gosc lower"
+   },
+   "whittle": {
+    "scheme": "whittle_nc",
+    "point": "eta0.3",
+    "J": 1.183568,
+    "lo": 0.019628625000000042,
+    "hi": 0.4432190999999999,
+    "verdict": "gosc lower"
+   },
+   "aoii": {
+    "scheme": "aoii",
+    "point": "eta0.055",
+    "J": 1.163366,
+    "lo": -0.0035172999999999724,
+    "hi": 0.42131614999999983,
+    "verdict": "n.s."
+   },
+   "learned": {
+    "scheme": "learned_s4",
+    "point": "eta5.18e-05",
+    "J": 0.9037030000000001,
+    "lo": -0.24902162500000002,
+    "hi": 0.1443334,
+    "verdict": "n.s."
+   },
+   "tom2c": {
+    "scheme": "tom2c",
+    "point": "eta1.0",
+    "J": 1.009393,
+    "lo": -0.12137379999999998,
+    "hi": 0.23072069999999997,
+    "verdict": "n.s."
+   },
+   "schednet": {
+    "scheme": "schednet_s2",
+    "point": "k403",
+    "J": 1.26173,
+    "lo": 0.065194075,
+    "hi": 0.5460055749999999,
+    "verdict": "gosc lower"
+   },
+   "periodic_good_v": {
+    "scheme": "periodic_good_v",
+    "point": "k4",
+    "J": 2.08787,
+    "lo": 0.94324275,
+    "hi": 1.317171,
+    "verdict": "gosc lower"
+   },
+   "aoi_good_v": {
+    "scheme": "aoi_good_v",
+    "point": "k4",
+    "J": 2.011568,
+    "lo": 0.8589166750000002,
+    "hi": 1.256769625,
+    "verdict": "gosc lower"
+   },
+   "gosc_convrate_v": {
+    "scheme": "gosc_convrate_v",
+    "point": "eta0.00017",
+    "J": 1.0283179999999998,
+    "lo": -0.11586377500000003,
+    "hi": 0.2596105749999999,
+    "verdict": "n.s."
+   },
+   "gosc_v": {
+    "scheme": "gosc_v",
+    "point": "eta0.00055",
+    "J": 1.173661,
+    "lo": 0.013812175000000017,
+    "hi": 0.41937394999999983,
+    "verdict": "gosc lower"
+   }
+  }
+ },
+ "rescue-W100/0.0003": {
+  "gosc": 1.208527,
+  "point": "eta0.001",
+  "others": {
+   "gosc_goodrate_v": {
+    "scheme": "gosc_goodrate_v",
+    "point": "eta0.001",
+    "J": 1.224465,
+    "lo": -0.09139874999999997,
+    "hi": 0.12327137499999996,
+    "verdict": "n.s."
+   },
+   "periodic": {
+    "scheme": "sem_ras_nc",
+    "point": "k8/th1.0",
+    "J": 2.145233,
+    "lo": 0.6953128499999998,
+    "hi": 1.1935457249999997,
+    "verdict": "gosc lower"
+   },
+   "whittle": {
+    "scheme": "whittle",
+    "point": "eta1.7",
+    "J": 1.8710380000000004,
+    "lo": 0.41957992499999996,
+    "hi": 0.9016113749999998,
+    "verdict": "gosc lower"
+   },
+   "aoii": {
+    "scheme": "aoii",
+    "point": "eta0.55",
+    "J": 1.9687120000000002,
+    "lo": 0.50943065,
+    "hi": 1.014031075,
+    "verdict": "gosc lower"
+   },
+   "learned": {
+    "scheme": "learned_s4",
+    "point": "eta0.000268",
+    "J": 1.33721,
+    "lo": -0.06071445,
+    "hi": 0.324509925,
+    "verdict": "n.s."
+   },
+   "tom2c": {
+    "scheme": "tom2c",
+    "point": "eta1.3",
+    "J": 1.9440660000000003,
+    "lo": 0.5146613999999999,
+    "hi": 0.9586606249999998,
+    "verdict": "gosc lower"
+   },
+   "schednet": {
+    "scheme": "schednet_s2",
+    "point": "k401",
+    "J": 1.632935,
+    "lo": 0.18897480000000003,
+    "hi": 0.658072,
+    "verdict": "gosc lower"
+   },
+   "periodic_good_v": {
+    "scheme": "periodic_good_v",
+    "point": "k8",
+    "J": 5.291734999999999,
+    "lo": 3.793937675,
+    "hi": 4.3945558,
+    "verdict": "gosc lower"
+   },
+   "aoi_good_v": {
+    "scheme": "aoi_good_v",
+    "point": "k4",
+    "J": 5.274703999999999,
+    "lo": 3.7887734749999997,
+    "hi": 4.353901899999999,
+    "verdict": "gosc lower"
+   },
+   "gosc_convrate_v": {
+    "scheme": "gosc_convrate_v",
+    "point": "eta0.001",
+    "J": 1.3969900000000002,
+    "lo": 0.004068124999999966,
+    "hi": 0.3745722999999999,
+    "verdict": "gosc lower"
+   },
+   "gosc_v": {
+    "scheme": "gosc_v",
+    "point": "eta0.00055",
+    "J": 1.3809829999999998,
+    "lo": -0.020929124999999955,
+    "hi": 0.36359415,
+    "verdict": "n.s."
+   }
+  }
+ },
+ "rescue-W100/0.001": {
+  "gosc": 1.3538200000000002,
+  "point": "eta0.007692",
+  "others": {
+   "gosc_goodrate_v": {
+    "scheme": "gosc_goodrate_v",
+    "point": "eta0.001",
+    "J": 1.5615499999999995,
+    "lo": -0.011143249999999973,
+    "hi": 0.42718149999999994,
+    "verdict": "n.s."
+   },
+   "periodic": {
+    "scheme": "sem_ras_nc",
+    "point": "k8/th1.0",
+    "J": 3.95411,
+    "lo": 2.27837775,
+    "hi": 2.938949,
+    "verdict": "gosc lower"
+   },
+   "whittle": {
+    "scheme": "whittle",
+    "point": "eta10.0",
+    "J": 2.6652900000000006,
+    "lo": 1.0882485,
+    "hi": 1.5315912499999997,
+    "verdict": "gosc lower"
+   },
+   "aoii": {
+    "scheme": "aoii",
+    "point": "eta1.7",
+    "J": 2.63969,
+    "lo": 1.06826675,
+    "hi": 1.5037745,
+    "verdict": "gosc lower"
+   },
+   "learned": {
+    "scheme": "learned_s4",
+    "point": "eta0.000268",
+    "J": 1.6807000000000003,
+    "lo": 0.12332750000000002,
+    "hi": 0.528574,
+    "verdict": "gosc lower"
+   },
+   "tom2c": {
+    "scheme": "tom2c",
+    "point": "eta3.0",
+    "J": 2.3960299999999997,
+    "lo": 0.84160825,
+    "hi": 1.2457789999999997,
+    "verdict": "gosc lower"
+   },
+   "schednet": {
+    "scheme": "schednet_s2",
+    "point": "k801",
+    "J": 2.1992899999999995,
+    "lo": 0.633502,
+    "hi": 1.0528229999999998,
+    "verdict": "gosc lower"
+   },
+   "periodic_good_v": {
+    "scheme": "periodic_good_v",
+    "point": "k8",
+    "J": 16.542450000000002,
+    "lo": 14.399899250000004,
+    "hi": 16.0049205,
+    "verdict": "gosc lower"
+   },
+   "aoi_good_v": {
+    "scheme": "aoi_good_v",
+    "point": "k16",
+    "J": 16.91056,
+    "lo": 14.891997000000003,
+    "hi": 16.253811250000002,
+    "verdict": "gosc lower"
+   },
+   "gosc_convrate_v": {
+    "scheme": "gosc_convrate_v",
+    "point": "eta0.001",
+    "J": 1.9033000000000002,
+    "lo": 0.34301875,
+    "hi": 0.7489827499999999,
+    "verdict": "gosc lower"
+   },
+   "gosc_v": {
+    "scheme": "gosc_v",
+    "point": "eta0.003",
+    "J": 1.8346500000000003,
+    "lo": 0.26472575,
+    "hi": 0.6916419999999999,
+    "verdict": "gosc lower"
+   }
+  }
+ },
+ "rescue-W50/3e-05": {
+  "gosc": 0.7169606000000001,
+  "point": "eta3e-05",
+  "others": {
+   "gosc_goodrate_v": {
+    "scheme": "gosc_goodrate_v",
+    "point": "eta1.7e-05",
+    "J": 0.6313325999999999,
+    "lo": -0.25488673,
+    "hi": 0.08225289749999995,
+    "verdict": "n.s."
+   },
+   "periodic": {
+    "scheme": "sem_raf_nc",
+    "point": "k4",
+    "J": 0.7557302000000002,
+    "lo": -0.13721593499999996,
+    "hi": 0.21071711999999995,
+    "verdict": "n.s."
+   },
+   "whittle": {
+    "scheme": "whittle",
+    "point": "eta0.1",
+    "J": 0.9320121,
+    "lo": 0.01350769250000002,
+    "hi": 0.4144944724999998,
+    "verdict": "gosc lower"
+   },
+   "aoii": {
+    "scheme": "aoii",
+    "point": "eta0.01",
+    "J": 0.8780003999999999,
+    "lo": -0.013922897499999979,
+    "hi": 0.3442480875,
+    "verdict": "n.s."
+   },
+   "learned": {
+    "scheme": "learned_s4",
+    "point": "eta3.73e-05",
+    "J": 0.7353900000000002,
+    "lo": -0.1663520525,
+    "hi": 0.20735900750000003,
+    "verdict": "n.s."
+   },
+   "tom2c": {
+    "scheme": "tom2c",
+    "point": "eta0.1",
+    "J": 0.8144672,
+    "lo": -0.10145338749999999,
+    "hi": 0.2902639799999998,
+    "verdict": "n.s."
+   },
+   "schednet": {
+    "scheme": "schednet_s2",
+    "point": "k102",
+    "J": 1.0178498,
+    "lo": 0.09564747000000005,
+    "hi": 0.49963460749999994,
+    "verdict": "gosc lower"
+   },
+   "periodic_good_v": {
+    "scheme": "periodic_good_v",
+    "point": "k1",
+    "J": 0.8538430000000001,
+    "lo": -0.03736565500000002,
+    "hi": 0.30880329,
+    "verdict": "n.s."
+   },
+   "aoi_good_v": {
+    "scheme": "aoi_good_v",
+    "point": "k2",
+    "J": 0.9140103,
+    "lo": 0.018088502499999992,
+    "hi": 0.3790216399999999,
+    "verdict": "gosc lower"
+   },
+   "gosc_convrate_v": {
+    "scheme": "gosc_convrate_v",
+    "point": "eta3e-06",
+    "J": 0.8183011,
+    "lo": -0.07167639000000002,
+    "hi": 0.276475655,
+    "verdict": "n.s."
+   },
+   "gosc_v": {
+    "scheme": "gosc_v",
+    "point": "eta1.7e-05",
+    "J": 0.6725358999999999,
+    "lo": -0.2012790925,
+    "hi": 0.11329599499999994,
+    "verdict": "n.s."
+   }
+  }
+ },
+ "rescue-W50/0.0001": {
+  "gosc": 0.943202,
+  "point": "eta3e-05",
+  "others": {
+   "gosc_goodrate_v": {
+    "scheme": "gosc_goodrate_v",
+    "point": "eta0.00017",
+    "J": 0.8870399999999999,
+    "lo": -0.252340125,
+    "hi": 0.15038029999999994,
+    "verdict": "n.s."
+   },
+   "periodic": {
+    "scheme": "sem_ras_nc",
+    "point": "k8/th1.0",
+    "J": 1.628719,
+    "lo": 0.45879080000000005,
+    "hi": 0.917287475,
+    "verdict": "gosc lower"
+   },
+   "whittle": {
+    "scheme": "whittle_nc",
+    "point": "eta0.3",
+    "J": 1.277274,
+    "lo": 0.10734640000000002,
+    "hi": 0.5674051999999999,
+    "verdict": "gosc lower"
+   },
+   "aoii": {
+    "scheme": "aoii",
+    "point": "eta0.1",
+    "J": 1.3925969999999999,
+    "lo": 0.229237475,
+    "hi": 0.6795507499999999,
+    "verdict": "gosc lower"
+   },
+   "learned": {
+    "scheme": "learned_s4",
+    "point": "eta0.000268",
+    "J": 1.2293079999999998,
+    "lo": 0.05471709999999996,
+    "hi": 0.5287228499999999,
+    "verdict": "gosc lower"
+   },
+   "tom2c": {
+    "scheme": "tom2c",
+    "point": "eta1.0",
+    "J": 1.0650140000000001,
+    "lo": -0.07578542500000002,
+    "hi": 0.327130975,
+    "verdict": "n.s."
+   },
+   "schednet": {
+    "scheme": "schednet_s2",
+    "point": "k101",
+    "J": 1.352225,
+    "lo": 0.19121655000000004,
+    "hi": 0.63131625,
+    "verdict": "gosc lower"
+   },
+   "periodic_good_v": {
+    "scheme": "periodic_good_v",
+    "point": "k1",
+    "J": 1.9128100000000003,
+    "lo": 0.77218785,
+    "hi": 1.16740175,
+    "verdict": "gosc lower"
+   },
+   "aoi_good_v": {
+    "scheme": "aoi_good_v",
+    "point": "k2",
+    "J": 1.9967010000000005,
+    "lo": 0.8493639499999999,
+    "hi": 1.2579922499999998,
+    "verdict": "gosc lower"
+   },
+   "gosc_convrate_v": {
+    "scheme": "gosc_convrate_v",
+    "point": "eta0.001",
+    "J": 1.102241,
+    "lo": -0.053535399999999976,
+    "hi": 0.37352944999999993,
+    "verdict": "n.s."
+   },
+   "gosc_v": {
+    "scheme": "gosc_v",
+    "point": "eta5.5e-05",
+    "J": 1.046362,
+    "lo": -0.06580624999999996,
+    "hi": 0.2810365499999999,
+    "verdict": "n.s."
+   }
+  }
+ },
+ "rescue-W50/0.0003": {
+  "gosc": 1.2052,
+  "point": "eta0.001",
+  "others": {
+   "gosc_goodrate_v": {
+    "scheme": "gosc_goodrate_v",
+    "point": "eta0.001",
+    "J": 1.2114709999999997,
+    "lo": -0.10686157500000004,
+    "hi": 0.11830972499999999,
+    "verdict": "n.s."
+   },
+   "periodic": {
+    "scheme": "sem_ras_nc",
+    "point": "k8/th1.0",
+    "J": 2.146157,
+    "lo": 0.69796105,
+    "hi": 1.2008351499999999,
+    "verdict": "gosc lower"
+   },
+   "whittle": {
+    "scheme": "whittle",
+    "point": "eta1.7",
+    "J": 1.8394620000000002,
+    "lo": 0.40789295,
+    "hi": 0.8610040499999998,
+    "verdict": "gosc lower"
+   },
+   "aoii": {
+    "scheme": "aoii",
+    "point": "eta1.0",
+    "J": 1.9322489999999997,
+    "lo": 0.487930925,
+    "hi": 0.9817974249999999,
+    "verdict": "gosc lower"
+   },
+   "learned": {
+    "scheme": "learned_s4",
+    "point": "eta0.000268",
+    "J": 1.327924,
+    "lo": -0.0653271,
+    "hi": 0.3145309749999998,
+    "verdict": "n.s."
+   },
+   "tom2c": {
+    "scheme": "tom2c",
+    "point": "eta1.0",
+    "J": 1.495042,
+    "lo": 0.08579929999999995,
+    "hi": 0.4926514999999999,
+    "verdict": "gosc lower"
+   },
+   "schednet": {
+    "scheme": "schednet_s2",
+    "point": "k201",
+    "J": 1.604044,
+    "lo": 0.17701775000000003,
+    "hi": 0.612079075,
+    "verdict": "gosc lower"
+   },
+   "periodic_good_v": {
+    "scheme": "periodic_good_v",
+    "point": "k4",
+    "J": 5.096596999999999,
+    "lo": 3.6049294999999995,
+    "hi": 4.186400924999999,
+    "verdict": "gosc lower"
+   },
+   "aoi_good_v": {
+    "scheme": "aoi_good_v",
+    "point": "k2",
+    "J": 5.090102999999999,
+    "lo": 3.5538754750000003,
+    "hi": 4.211095874999998,
+    "verdict": "gosc lower"
+   },
+   "gosc_convrate_v": {
+    "scheme": "gosc_convrate_v",
+    "point": "eta0.001",
+    "J": 1.206723,
+    "lo": -0.18476094999999998,
+    "hi": 0.18790027499999995,
+    "verdict": "n.s."
+   },
+   "gosc_v": {
+    "scheme": "gosc_v",
+    "point": "eta0.00055",
+    "J": 1.267033,
+    "lo": -0.129855325,
+    "hi": 0.26173459999999993,
+    "verdict": "n.s."
+   }
+  }
+ },
+ "rescue-W50/0.001": {
+  "gosc": 1.3541800000000004,
+  "point": "eta0.007692",
+  "others": {
+   "gosc_goodrate_v": {
+    "scheme": "gosc_goodrate_v",
+    "point": "eta0.001",
+    "J": 1.5415699999999994,
+    "lo": -0.027780749999999958,
+    "hi": 0.40412449999999994,
+    "verdict": "n.s."
+   },
+   "periodic": {
+    "scheme": "sem_ras_nc",
+    "point": "k8/th1.0",
+    "J": 3.9571899999999998,
+    "lo": 2.2809725,
+    "hi": 2.9415232499999995,
+    "verdict": "gosc lower"
+   },
+   "whittle": {
+    "scheme": "whittle",
+    "point": "eta10.0",
+    "J": 2.4586200000000002,
+    "lo": 0.8608115000000001,
+    "hi": 1.3412867499999996,
+    "verdict": "gosc lower"
+   },
+   "aoii": {
+    "scheme": "aoii",
+    "point": "eta3.0",
+    "J": 2.4786599999999996,
+    "lo": 0.9188689999999999,
+    "hi": 1.3318444999999997,
+    "verdict": "gosc lower"
+   },
+   "learned": {
+    "scheme": "learned_s4",
+    "point": "eta0.000268",
+    "J": 1.6730800000000001,
+    "lo": 0.11463600000000003,
+    "hi": 0.5228364999999999,
+    "verdict": "gosc lower"
+   },
+   "tom2c": {
+    "scheme": "tom2c",
+    "point": "eta2.2",
+    "J": 2.39998,
+    "lo": 0.8444397499999998,
+    "hi": 1.25027425,
+    "verdict": "gosc lower"
+   },
+   "schednet": {
+    "scheme": "schednet_s2",
+    "point": "k401",
+    "J": 2.1899,
+    "lo": 0.61924525,
+    "hi": 1.04806025,
+    "verdict": "gosc lower"
+   },
+   "periodic_good_v": {
+    "scheme": "periodic_good_v",
+    "point": "k4",
+    "J": 15.681989999999999,
+    "lo": 13.554302000000002,
+    "hi": 15.157684000000001,
+    "verdict": "gosc lower"
+   },
+   "aoi_good_v": {
+    "scheme": "aoi_good_v",
+    "point": "k2",
+    "J": 15.917010000000003,
+    "lo": 13.704875,
+    "hi": 15.426220249999998,
+    "verdict": "gosc lower"
+   },
+   "gosc_convrate_v": {
+    "scheme": "gosc_convrate_v",
+    "point": "eta0.001",
+    "J": 1.5724100000000005,
+    "lo": 0.0034442500000000094,
+    "hi": 0.429611,
+    "verdict": "gosc lower"
+   },
+   "gosc_v": {
+    "scheme": "gosc_v",
+    "point": "eta0.001",
+    "J": 1.70118,
+    "lo": 0.13323649999999998,
+    "hi": 0.5642217499999997,
+    "verdict": "gosc lower"
+   }
+  }
+ },
+ "rescue-snr-5/3e-05": {
+  "gosc": 1.0535052999999999,
+  "point": "eta0.001",
+  "others": {
+   "gosc_goodrate_v": {
+    "scheme": "gosc_goodrate_v",
+    "point": "eta1.7e-05",
+    "J": 0.9199249,
+    "lo": -0.33507430000000005,
+    "hi": 0.06751081250000003,
+    "verdict": "n.s."
+   },
+   "periodic": {
+    "scheme": "sem_ras_nc",
+    "point": "k8/th1.0",
+    "J": 2.0360826999999997,
+    "lo": 0.7351696325,
+    "hi": 1.2341384125000001,
+    "verdict": "gosc lower"
+   },
+   "whittle": {
+    "scheme": "whittle_nc",
+    "point": "eta0.055",
+    "J": 1.4833992,
+    "lo": 0.2226751025,
+    "hi": 0.6397945724999998,
+    "verdict": "gosc lower"
+   },
+   "aoii": {
+    "scheme": "aoii",
+    "point": "eta0.03",
+    "J": 1.3417892,
+    "lo": 0.08020681500000003,
+    "hi": 0.4990244525,
+    "verdict": "gosc lower"
+   },
+   "learned": {
+    "scheme": "learned_s4",
+    "point": "eta5.18e-05",
+    "J": 0.9217875,
+    "lo": -0.34438759,
+    "hi": 0.07934469499999991,
+    "verdict": "n.s."
+   },
+   "tom2c": {
+    "scheme": "tom2c",
+    "point": "eta0.3",
+    "J": 1.5107794000000003,
+    "lo": 0.23595854750000003,
+    "hi": 0.6736690824999999,
+    "verdict": "gosc lower"
+   },
+   "schednet": {
+    "scheme": "schednet_s2",
+    "point": "k202",
+    "J": 1.3683547999999999,
+    "lo": 0.10183639000000007,
+    "hi": 0.54213893,
+    "verdict": "gosc lower"
+   },
+   "periodic_good_v": {
+    "scheme": "periodic_good_v",
+    "point": "k2",
+    "J": 1.9163238999999999,
+    "lo": 0.6211128124999999,
+    "hi": 1.10800588,
+    "verdict": "gosc lower"
+   },
+   "aoi_good_v": {
+    "scheme": "aoi_good_v",
+    "point": "k2",
+    "J": 1.8919740000000003,
+    "lo": 0.6021312400000002,
+    "hi": 1.0797760575,
+    "verdict": "gosc lower"
+   },
+   "gosc_convrate_v": {
+    "scheme": "gosc_convrate_v",
+    "point": "eta1.7e-05",
+    "J": 1.133334,
+    "lo": -0.11119594249999999,
+    "hi": 0.26844442749999975,
+    "verdict": "n.s."
+   },
+   "gosc_v": {
+    "scheme": "gosc_v",
+    "point": "eta3e-05",
+    "J": 1.0761243,
+    "lo": -0.17223618000000002,
+    "hi": 0.221874415,
+    "verdict": "n.s."
+   }
+  }
+ },
+ "rescue-snr-5/0.0001": {
+  "gosc": 1.178351,
+  "point": "eta0.001",
+  "others": {
+   "gosc_goodrate_v": {
+    "scheme": "gosc_goodrate_v",
+    "point": "eta0.00017",
+    "J": 1.211466,
+    "lo": -0.14467175,
+    "hi": 0.21221902499999998,
+    "verdict": "n.s."
+   },
+   "periodic": {
+    "scheme": "sem_ras_nc",
+    "point": "k8/th1.0",
+    "J": 3.473609,
+    "lo": 1.9939934749999997,
+    "hi": 2.603826075,
+    "verdict": "gosc lower"
+   },
+   "whittle": {
+    "scheme": "whittle",
+    "point": "eta0.55",
+    "J": 2.234978,
+    "lo": 0.8286636000000003,
+    "hi": 1.2824440499999998,
+    "verdict": "gosc lower"
+   },
+   "aoii": {
+    "scheme": "aoii",
+    "point": "eta0.17",
+    "J": 2.252427,
+    "lo": 0.8394788500000001,
+    "hi": 1.303694325,
+    "verdict": "gosc lower"
+   },
+   "learned": {
+    "scheme": "learned_s4",
+    "point": "eta5.18e-05",
+    "J": 1.1826250000000003,
+    "lo": -0.20910382499999994,
+    "hi": 0.21757249999999992,
+    "verdict": "n.s."
+   },
+   "tom2c": {
+    "scheme": "tom2c",
+    "point": "eta1.7",
+    "J": 2.1814109999999998,
+    "lo": 0.7589661750000001,
+    "hi": 1.2532565750000002,
+    "verdict": "gosc lower"
+   },
+   "schednet": {
+    "scheme": "schednet_s2",
+    "point": "k402",
+    "J": 1.7724360000000003,
+    "lo": 0.39378900000000006,
+    "hi": 0.79816205,
+    "verdict": "gosc lower"
+   },
+   "periodic_good_v": {
+    "scheme": "periodic_good_v",
+    "point": "k2",
+    "J": 4.824413,
+    "lo": 3.2888209500000007,
+    "hi": 4.017470175000001,
+    "verdict": "gosc lower"
+   },
+   "aoi_good_v": {
+    "scheme": "aoi_good_v",
+    "point": "k2",
+    "J": 4.766580000000001,
+    "lo": 3.2408195750000006,
+    "hi": 3.9549823000000006,
+    "verdict": "gosc lower"
+   },
+   "gosc_convrate_v": {
+    "scheme": "gosc_convrate_v",
+    "point": "eta0.001",
+    "J": 1.419773,
+    "lo": 0.04075122499999999,
+    "hi": 0.44334187499999983,
+    "verdict": "gosc lower"
+   },
+   "gosc_v": {
+    "scheme": "gosc_v",
+    "point": "eta0.0017",
+    "J": 1.2692409999999998,
+    "lo": -0.11999889999999998,
+    "hi": 0.3109873749999999,
+    "verdict": "n.s."
+   }
+  }
+ },
+ "rescue-snr-5/0.0003": {
+  "gosc": 1.5350529999999998,
+  "point": "eta0.001",
+  "others": {
+   "gosc_goodrate_v": {
+    "scheme": "gosc_goodrate_v",
+    "point": "eta0.0017",
+    "J": 1.7362910000000003,
+    "lo": 0.01923447500000001,
+    "hi": 0.3885503749999999,
+    "verdict": "gosc lower"
+   },
+   "periodic": {
+    "scheme": "sem_ras_nc",
+    "point": "k8/th1.0",
+    "J": 7.580827,
+    "lo": 5.503923475,
+    "hi": 6.605337349999998,
+    "verdict": "gosc lower"
+   },
+   "whittle": {
+    "scheme": "whittle",
+    "point": "eta10.0",
+    "J": 3.0100290000000003,
+    "lo": 1.22078185,
+    "hi": 1.7315391499999992,
+    "verdict": "gosc lower"
+   },
+   "aoii": {
+    "scheme": "aoii",
+    "point": "eta3.0",
+    "J": 2.7155979999999995,
+    "lo": 0.9505222,
+    "hi": 1.41536135,
+    "verdict": "gosc lower"
+   },
+   "learned": {
+    "scheme": "learned_s4",
+    "point": "eta0.000268",
+    "J": 1.921617,
+    "lo": 0.20011217499999998,
+    "hi": 0.5692848249999998,
+    "verdict": "gosc lower"
+   },
+   "tom2c": {
+    "scheme": "tom2c",
+    "point": "eta3.0",
+    "J": 2.700694,
+    "lo": 0.9344483500000001,
+    "hi": 1.3998687250000001,
+    "verdict": "gosc lower"
+   },
+   "schednet": {
+    "scheme": "schednet_s2",
+    "point": "k801",
+    "J": 2.631928,
+    "lo": 0.8674774749999999,
+    "hi": 1.32266045,
+    "verdict": "gosc lower"
+   },
+   "periodic_good_v": {
+    "scheme": "periodic_good_v",
+    "point": "k2",
+    "J": 13.133238999999998,
+    "lo": 10.787475849999996,
+    "hi": 12.453728224999997,
+    "verdict": "gosc lower"
+   },
+   "aoi_good_v": {
+    "scheme": "aoi_good_v",
+    "point": "k2",
+    "J": 12.97974,
+    "lo": 10.670860724999997,
+    "hi": 12.249070549999997,
+    "verdict": "gosc lower"
+   },
+   "gosc_convrate_v": {
+    "scheme": "gosc_convrate_v",
+    "point": "eta0.001",
+    "J": 1.859319,
+    "lo": 0.11853259999999997,
+    "hi": 0.5323896,
+    "verdict": "gosc lower"
+   },
+   "gosc_v": {
+    "scheme": "gosc_v",
+    "point": "eta0.0017",
+    "J": 1.6877229999999996,
+    "lo": -0.060604125,
+    "hi": 0.37177029999999983,
+    "verdict": "n.s."
+   }
+  }
+ },
+ "rescue-snr-5/0.001": {
+  "gosc": 2.4692399999999997,
+  "point": "eta0.0035",
+  "others": {
+   "gosc_goodrate_v": {
+    "scheme": "gosc_goodrate_v",
+    "point": "eta0.01",
+    "J": 2.814320000000001,
+    "lo": 0.08001875000000004,
+    "hi": 0.5970702500000001,
+    "verdict": "gosc lower"
+   },
+   "periodic": {
+    "scheme": "sem_ras_nc",
+    "point": "k8/th1.0",
+    "J": 21.95609,
+    "lo": 17.966947750000003,
+    "hi": 21.0386675,
+    "verdict": "gosc lower"
+   },
+   "whittle": {
+    "scheme": "whittle",
+    "point": "eta10.0",
+    "J": 5.343430000000001,
+    "lo": 2.52276925,
+    "hi": 3.2167799999999995,
+    "verdict": "gosc lower"
+   },
+   "aoii": {
+    "scheme": "aoii",
+    "point": "eta3.0",
+    "J": 4.408660000000001,
+    "lo": 1.64335325,
+    "hi": 2.22827,
+    "verdict": "gosc lower"
+   },
+   "learned": {
+    "scheme": "learned_s4",
+    "point": "eta0.000268",
+    "J": 3.6053900000000003,
+    "lo": 0.865783,
+    "hi": 1.4047487499999998,
+    "verdict": "gosc lower"
+   },
+   "tom2c": {
+    "scheme": "tom2c",
+    "point": "eta3.0",
+    "J": 4.35898,
+    "lo": 1.6005395000000002,
+    "hi": 2.1740120000000003,
+    "verdict": "gosc lower"
+   },
+   "schednet": {
+    "scheme": "schednet_s2",
+    "point": "k801",
+    "J": 5.03976,
+    "lo": 2.23804275,
+    "hi": 2.902237000000001,
+    "verdict": "gosc lower"
+   },
+   "periodic_good_v": {
+    "scheme": "periodic_good_v",
+    "point": "k2",
+    "J": 42.21413,
+    "lo": 37.14950700000001,
+    "hi": 42.492957249999996,
+    "verdict": "gosc lower"
+   },
+   "aoi_good_v": {
+    "scheme": "aoi_good_v",
+    "point": "k2",
+    "J": 41.7258,
+    "lo": 36.84245575,
+    "hi": 41.72003375,
+    "verdict": "gosc lower"
+   },
+   "gosc_convrate_v": {
+    "scheme": "gosc_convrate_v",
+    "point": "eta0.01",
+    "J": 2.9569300000000003,
+    "lo": 0.24938000000000002,
+    "hi": 0.7143609999999999,
+    "verdict": "gosc lower"
+   },
+   "gosc_v": {
+    "scheme": "gosc_v",
+    "point": "eta0.01",
+    "J": 2.8601300000000003,
+    "lo": 0.12873599999999996,
+    "hi": 0.6402662499999997,
+    "verdict": "gosc lower"
+   }
+  }
+ }
+}

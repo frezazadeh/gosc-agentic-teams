@@ -1,0 +1,317 @@
+{
+ "search-W100/gosc_goodrate_v": [
+  "gosc_goodrate",
+  "eta5.5e-06",
+  8186.935
+ ],
+ "search-W100/periodic": [
+  "sem_raf",
+  "k4",
+  13778.12
+ ],
+ "search-W100/whittle": [
+  "whittle",
+  "eta0.03",
+  11083.275
+ ],
+ "search-W100/aoii": [
+  "aoii",
+  "eta0.0055",
+  10794.62
+ ],
+ "search-W100/learned": [
+  "learned_s2",
+  "eta0.000193",
+  15776.01
+ ],
+ "search-W100/tom2c": [
+  "tom2c",
+  "eta0.1",
+  10645.125
+ ],
+ "search-W100/periodic_good_v": [
+  "periodic_good_v",
+  "k8",
+  14016.79
+ ],
+ "search-W100/aoi_good_v": [
+  "aoi_good_v",
+  "k2",
+  14432.885
+ ],
+ "search-W100/gosc_v": [
+  "gosc",
+  "eta1.7e-05",
+  9809.72
+ ],
+ "search-K10/gosc_goodrate_v": [
+  "gosc_goodrate",
+  "eta5.5e-05",
+  5563.105
+ ],
+ "search-K10/periodic": [
+  "sem_ras",
+  "k4/th0.02",
+  15614.02
+ ],
+ "search-K10/whittle": [
+  "whittle",
+  "eta0.055",
+  9510.105
+ ],
+ "search-K10/aoii": [
+  "aoii",
+  "eta0.003",
+  13534.815
+ ],
+ "search-K10/learned": [
+  "learned_s2",
+  "eta0.000518",
+  5422.07
+ ],
+ "search-K10/tom2c": [
+  "tom2c",
+  "eta0.1",
+  14410.03
+ ],
+ "search-K10/periodic_good_v": [
+  "periodic_good_v",
+  "k2",
+  16414.37
+ ],
+ "search-K10/aoi_good_v": [
+  "aoi_good_v",
+  "k4",
+  15532.615
+ ],
+ "search-K10/gosc_convrate_v": [
+  "gosc_convrate",
+  "eta3e-05",
+  7563.6
+ ],
+ "search-K10/gosc_v": [
+  "gosc",
+  "eta0.0003",
+  2442.005
+ ],
+ "search-clustered/gosc_goodrate_v": [
+  "gosc_goodrate",
+  "eta3e-05",
+  3797.805
+ ],
+ "search-clustered/periodic": [
+  "sem_ras",
+  "k4/th0.2",
+  7838.555
+ ],
+ "search-clustered/whittle": [
+  "whittle",
+  "eta0.055",
+  5610.425
+ ],
+ "search-clustered/aoii": [
+  "aoii",
+  "eta0.017",
+  5346.545
+ ],
+ "search-clustered/learned": [
+  "learned_s2",
+  "eta0.000518",
+  5587.44
+ ],
+ "search-clustered/tom2c": [
+  "tom2c",
+  "eta0.55",
+  4699.53
+ ],
+ "search-clustered/schednet": [
+  "schednet_s1",
+  "k102",
+  6036.025
+ ],
+ "search-clustered/periodic_good_v": [
+  "periodic_good_v",
+  "k16",
+  8836.945
+ ],
+ "search-clustered/aoi_good_v": [
+  "aoi_good_v",
+  "k8",
+  9678.06
+ ],
+ "search-clustered/gosc_convrate_v": [
+  "gosc_convrate",
+  "eta0.0",
+  10152.525
+ ],
+ "search-clustered/gosc_v": [
+  "gosc",
+  "eta3e-05",
+  5973.545
+ ],
+ "rescue-W100/gosc_goodrate_v": [
+  "gosc_goodrate_v",
+  "eta0.0055",
+  344.14
+ ],
+ "rescue-W100/periodic": [
+  "sem_ras_nc",
+  "k2/th2.0",
+  6013.14
+ ],
+ "rescue-W100/whittle": [
+  "whittle",
+  "eta0.55",
+  2732.83
+ ],
+ "rescue-W100/aoii": [
+  "aoii",
+  "eta0.17",
+  2550.63
+ ],
+ "rescue-W100/learned": [
+  "learned_s4",
+  "eta0.00072",
+  403.885
+ ],
+ "rescue-W100/tom2c": [
+  "tom2c",
+  "eta1.3",
+  3835.265
+ ],
+ "rescue-W100/schednet": [
+  "schednet_s2",
+  "k803",
+  1665.855
+ ],
+ "rescue-W100/periodic_good_v": [
+  "periodic_good_v",
+  "k8",
+  15772.825
+ ],
+ "rescue-W100/aoi_good_v": [
+  "aoi_good_v",
+  "k8",
+  15962.81
+ ],
+ "rescue-W100/gosc_convrate_v": [
+  "gosc_convrate_v",
+  "eta0.003",
+  643.17
+ ],
+ "rescue-W100/gosc_v": [
+  "gosc_v",
+  "eta0.0055",
+  642.95
+ ],
+ "rescue-W50/gosc_goodrate_v": [
+  "gosc_goodrate_v",
+  "eta0.0055",
+  344.47
+ ],
+ "rescue-W50/periodic": [
+  "sem_ras_nc",
+  "k2/th1.0",
+  5951.235
+ ],
+ "rescue-W50/whittle": [
+  "whittle",
+  "eta0.55",
+  2725.04
+ ],
+ "rescue-W50/aoii": [
+  "aoii",
+  "eta0.17",
+  2988.48
+ ],
+ "rescue-W50/learned": [
+  "learned_s4",
+  "eta0.00072",
+  403.885
+ ],
+ "rescue-W50/tom2c": [
+  "tom2c",
+  "eta1.3",
+  1786.685
+ ],
+ "rescue-W50/schednet": [
+  "schednet_s2",
+  "k201",
+  1375.68
+ ],
+ "rescue-W50/periodic_good_v": [
+  "periodic_good_v",
+  "k4",
+  14991.63
+ ],
+ "rescue-W50/aoi_good_v": [
+  "aoi_good_v",
+  "k4",
+  14588.78
+ ],
+ "rescue-W50/gosc_convrate_v": [
+  "gosc_convrate_v",
+  "eta0.0055",
+  420.63
+ ],
+ "rescue-W50/gosc_v": [
+  "gosc_v",
+  "eta0.0055",
+  430.99
+ ],
+ "rescue-snr-5/gosc_goodrate_v": [
+  "gosc_goodrate_v",
+  "eta0.0017",
+  2009.65
+ ],
+ "rescue-snr-5/periodic": [
+  "sem_ras_nc",
+  "k4/th1.0",
+  30186.12
+ ],
+ "rescue-snr-5/whittle": [
+  "whittle",
+  "eta0.17",
+  12969.285
+ ],
+ "rescue-snr-5/aoii": [
+  "aoii",
+  "eta0.055",
+  9563.655
+ ],
+ "rescue-snr-5/learned": [
+  "learned_s4",
+  "eta0.000373",
+  2482.365
+ ],
+ "rescue-snr-5/tom2c": [
+  "tom2c",
+  "eta1.3",
+  9521.445
+ ],
+ "rescue-snr-5/schednet": [
+  "schednet_s2",
+  "k402",
+  5931.255
+ ],
+ "rescue-snr-5/periodic_good_v": [
+  "periodic_good_v",
+  "k4",
+  40060.335
+ ],
+ "rescue-snr-5/aoi_good_v": [
+  "aoi_good_v",
+  "k2",
+  39762.81
+ ],
+ "rescue-snr-5/gosc_convrate_v": [
+  "gosc_convrate_v",
+  "eta0.003",
+  1866.36
+ ],
+ "rescue-snr-5/gosc_v": [
+  "gosc_v",
+  "eta0.003",
+  1871.435
+ ]
+}
